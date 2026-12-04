@@ -126,6 +126,6 @@ def assign_districts(
                     "geocoded",
                 ]
 
-    counts = out["district_source"].value_counts(dropna=False).to_dict()
+    counts = out["district_source"].fillna("unassigned").value_counts().to_dict()
     log.info("District assignment: %s", {str(k): int(v) for k, v in counts.items()})
     return out

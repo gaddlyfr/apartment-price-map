@@ -22,9 +22,6 @@ class Settings(BaseSettings):
     # --- Location ---------------------------------------------------------------------------
     city: str = Field(default="Białystok", description="City to analyse (display name).")
     city_slug: str = Field(default="bialystok", description="ASCII slug used in file names/URLs.")
-    voivodeship_slug: str = Field(
-        default="podlaskie", description="Voivodeship slug used in portal search URLs."
-    )
 
     # --- Paths ------------------------------------------------------------------------------
     data_dir: Path = Path("data")
