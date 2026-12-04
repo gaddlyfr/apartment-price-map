@@ -3,12 +3,16 @@
 from __future__ import annotations
 
 import logging
+from typing import TYPE_CHECKING, cast
 
 import typer
 
 from apartment_price_map.config import Settings, get_settings
 from apartment_price_map.logging_config import setup_logging
 from apartment_price_map.text import slugify
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 app = typer.Typer(
     name="apm",
@@ -25,6 +29,17 @@ def _settings_for_city(city: str | None) -> Settings:
         return settings
     slug = slugify(city)
     return settings.model_copy(update={"city": city, "city_slug": slug})
+
+
+def _print_stats(stats: pd.DataFrame) -> None:
+    typer.echo(f"{'District':<22}{'n':>5}{'median PLN/m²':>15}{'p25-p75':>18}")
+    for row in stats.itertuples():
+        if row.enough_data:
+            spread = f"{row.p25:,.0f}-{row.p75:,.0f}"
+            median = f"{row.median_price_per_m2:,.0f}"
+        else:
+            spread, median = "not enough data", "-"
+        typer.echo(f"{row.district:<22}{row.listings_count:>5}{median:>15}{spread:>18}")
 
 
 @app.callback()
@@ -75,9 +90,19 @@ def scrape() -> None:
 
 
 @app.command()
-def process() -> None:
-    """Clean listings, assign districts and compute statistics."""
-    log.info("Not implemented yet.")
+def process(
+    dataset: str = typer.Option(
+        "auto", help="auto (scraped if available, else sample), sample or scraped."
+    ),
+) -> None:
+    """Clean listings, assign districts and compute per-district statistics."""
+    from apartment_price_map.pipeline import Dataset, run_processing
+
+    if dataset not in ("auto", "sample", "scraped"):
+        raise typer.BadParameter("must be auto, sample or scraped", param_hint="--dataset")
+    result = run_processing(get_settings(), cast(Dataset, dataset))
+    _print_stats(result.stats)
+    typer.echo(f"{len(result.listings)} clean listings ({result.dataset} data).")
 
 
 @app.command(name="map")
