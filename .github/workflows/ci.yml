@@ -29,7 +29,7 @@ jobs:
         run: uv run ruff format --check .
 
       - name: Mypy
-        run: uv run mypy src
+        run: uv run mypy src app
 
       - name: Pytest
         run: uv run pytest -m "not network"

@@ -7,14 +7,14 @@ install:
 lint:
 	uv run ruff check .
 	uv run ruff format --check .
-	uv run mypy src
+	uv run mypy src app
 
 format:
 	uv run ruff check --fix .
 	uv run ruff format .
 
 typecheck:
-	uv run mypy src
+	uv run mypy src app
 
 test:
 	uv run pytest -m "not network"

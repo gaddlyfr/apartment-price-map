@@ -161,7 +161,7 @@ def _overlay_html(city: str, frame: gpd.GeoDataFrame, dataset: str | None) -> st
     total = int(frame["listings_count"].sum())
     note = " · synthetic sample data" if dataset == "sample" else ""
     return f"""
-<div style="position: fixed; top: 12px; left: 56px; z-index: 9999; background: white;
+<div style="position: fixed; bottom: 28px; right: 10px; z-index: 9999; background: white;
             padding: 8px 12px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.3);
             font-family: system-ui, sans-serif; font-size: 13px;">
   <div style="font-size: 16px; font-weight: 600;">{title}</div>

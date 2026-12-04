@@ -173,9 +173,17 @@ def map_(
 
 
 @app.command()
-def dashboard() -> None:
-    """Launch the Streamlit dashboard."""
-    log.info("Not implemented yet.")
+def dashboard(port: int = typer.Option(8501, help="Port to serve the dashboard on.")) -> None:
+    """Launch the Streamlit dashboard (works on sample data if nothing was scraped)."""
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    script = Path("app/dashboard.py")
+    if not script.exists():  # running from outside the repo root
+        script = Path(__file__).resolve().parents[2] / "app" / "dashboard.py"
+    command = [sys.executable, "-m", "streamlit", "run", str(script), "--server.port", str(port)]
+    raise typer.Exit(subprocess.call(command))
 
 
 @app.command(name="run-all")
