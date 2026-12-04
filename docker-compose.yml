@@ -1,0 +1,13 @@
+services:
+  dashboard:
+    build: .
+    image: apartment-price-map:latest
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    # Uncomment to use your own scraped/processed data instead of the bundled sample:
+    # volumes:
+    #   - ./data:/app/data
+    restart: unless-stopped

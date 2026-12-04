@@ -187,6 +187,16 @@ def dashboard(port: int = typer.Option(8501, help="Port to serve the dashboard o
 
 
 @app.command(name="run-all")
-def run_all() -> None:
+def run_all(
+    pages: int | None = typer.Option(None, "--pages", min=1, help="Max result pages to scrape."),
+) -> None:
     """Run the full pipeline: districts -> scrape -> process -> map."""
-    log.info("Not implemented yet.")
+    from apartment_price_map.scraping import available_scrapers
+
+    districts(city=None, admin_level=9, refresh=False)
+    if available_scrapers():
+        scrape(pages=pages, source=None, no_cache=False)
+    else:
+        log.warning("No portal scraper enabled; continuing with existing or sample data.")
+    process(dataset="auto")
+    map_(markers=True, open_browser=False)
