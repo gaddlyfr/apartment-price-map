@@ -6,7 +6,9 @@ import logging
 
 import typer
 
+from apartment_price_map.config import Settings, get_settings
 from apartment_price_map.logging_config import setup_logging
+from apartment_price_map.text import slugify
 
 app = typer.Typer(
     name="apm",
@@ -17,6 +19,14 @@ app = typer.Typer(
 log = logging.getLogger("apartment_price_map")
 
 
+def _settings_for_city(city: str | None) -> Settings:
+    settings = get_settings()
+    if city is None or city == settings.city:
+        return settings
+    slug = slugify(city)
+    return settings.model_copy(update={"city": city, "city_slug": slug})
+
+
 @app.callback()
 def main(verbose: bool = typer.Option(False, "--verbose", "-v", help="Debug logging.")) -> None:
     """Apartment price map CLI."""
@@ -24,15 +34,38 @@ def main(verbose: bool = typer.Option(False, "--verbose", "-v", help="Debug logg
 
 
 @app.command()
-def sample() -> None:
-    """Generate a synthetic sample dataset in data/sample/."""
-    log.info("Not implemented yet.")
+def sample(
+    n: int = typer.Option(500, "--n", "-n", min=10, help="Number of synthetic listings."),
+    seed: int = typer.Option(42, help="Random seed (deterministic output)."),
+) -> None:
+    """Generate a synthetic sample dataset in data/sample/ (no scraping needed)."""
+    from apartment_price_map.sample import write_sample
+
+    settings = get_settings()
+    write_sample(settings.sample_districts_path, settings.sample_listings_path, n, seed)
 
 
 @app.command()
-def districts() -> None:
-    """Download and cache district boundaries for the configured city."""
-    log.info("Not implemented yet.")
+def districts(
+    city: str | None = typer.Option(None, help="City name as in OSM, e.g. 'Kraków'."),
+    admin_level: int = typer.Option(9, help="OSM admin_level of districts inside the city."),
+    refresh: bool = typer.Option(False, help="Re-download even if cached."),
+) -> None:
+    """Download and cache district boundaries (OpenStreetMap / Overpass API)."""
+    from apartment_price_map.geo.districts import district_summary, get_districts
+
+    settings = _settings_for_city(city)
+    gdf = get_districts(
+        settings.city,
+        settings.districts_path,
+        fallback_path=settings.sample_districts_path,
+        refresh=refresh,
+        admin_level=admin_level,
+        user_agent=settings.nominatim_user_agent,
+    )
+    for row in district_summary(gdf):
+        typer.echo(f"  {row['district']:<24} {row['area_km2']:>7.2f} km²")
+    typer.echo(f"{len(gdf)} districts -> {settings.districts_path}")
 
 
 @app.command()

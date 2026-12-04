@@ -1,0 +1,501 @@
+listing_id,source,url,price_pln,area_m2,price_per_m2,rooms,floor,build_year,market,district_raw,lat,lon,district,scraped_at
+S00362,sample,https://example.com/listing/S00362,873000.0,77.2,11313.22,3,2,2026,primary,Wygoda,53.143935,23.197404,,2026-11-17T12:00:00+00:00
+S00074,sample,https://example.com/listing/S00074,422000.0,46.3,9113.92,2,0,1983,secondary,Mickiewicza,,,,2026-11-24T07:00:00+00:00
+S00375,sample,https://example.com/listing/S00375,585000.0,57.0,10258.4,4,1,2003,secondary,Słoneczny Stok,53.128188,23.106627,,2026-11-24T07:00:00+00:00
+S00156,sample,https://example.com/listing/S00156,295000.0,30.2,9756.58,2,2,2014,secondary,Sienkiewicza,,,,2026-11-27T12:00:00+00:00
+S00105,sample,https://example.com/listing/S00105,191000.0,20.2,9446.07,2,4,1989,secondary,Nowe Miasto,53.111693,23.111251,,2026-11-22T06:00:00+00:00
+S00395,sample,https://example.com/listing/S00395,510000.0,78.1,6531.98,4,5,1974,secondary,,53.120133,23.094049,,2026-11-22T06:00:00+00:00
+S00378,sample,https://example.com/listing/S00378,640000.0,72.0,8884.59,4,1,1995,secondary,Piasta I,53.130748,23.188326,,2026-11-21T00:00:00+00:00
+S00125,sample,https://example.com/listing/S00125,502000.0,55.7,9010.09,2,2,1999,secondary,Piasta I,53.130946,23.199427,,2026-11-17T12:00:00+00:00
+S00069,sample,https://example.com/listing/S00069,490000.0,57.7,8493.68,2,4,1970,secondary,Nowe Miasto,53.09555,23.132963,,2026-11-28T10:00:00+00:00
+S00451,sample,https://example.com/listing/S00451,548000.0,52.7,10405.41,2,5,2024,primary,Piasta I,53.135141,23.190411,,2026-11-29T20:00:00+00:00
+S00010,sample,https://example.com/listing/S00010,527000.0,61.0,8640.44,2,0,2014,secondary,,53.126343,23.18264,,2026-11-20T10:00:00+00:00
+S00195,sample,https://example.com/listing/S00195,409000.0,42.0,9748.77,2,4,2025,primary,Piaski,53.116743,23.147625,,2026-11-28T00:00:00+00:00
+S00407,sample,https://example.com/listing/S00407,274000.0,35.6,7692.13,1,0,1980,secondary,Dziesięciny 2,,,,2026-11-23T13:00:00+00:00
+S00085,sample,https://example.com/listing/S00085,572000.0,62.5,9146.07,2,3,2019,secondary,,53.121205,23.119366,,2026-11-30T01:00:00+00:00
+S00372,sample,https://example.com/listing/S00372,483000.0,61.1,7901.55,3,3,1951,secondary,Białostoczek,53.150965,23.155353,,2026-11-27T03:00:00+00:00
+S00389,sample,https://example.com/listing/S00389,392000.0,39.7,9873.6,2,2,2023,secondary,Dojlidy,53.109762,23.168385,,2026-11-22T21:00:00+00:00
+S00351,sample,https://example.com/listing/S00351,515000.0,56.8,9066.82,3,2,2012,secondary,Piasta I,,,,2026-11-28T11:00:00+00:00
+S00031,sample,https://example.com/listing/S00031,616000.0,46.5,13240.28,2,4,2027,primary,Centrum,53.136967,23.151297,,2026-11-17T22:00:00+00:00
+S00317,sample,https://example.com/listing/S00317,612000.0,85.6,7148.39,5,10,1985,secondary,Dziesięciny II,53.153218,23.120461,,2026-11-29T00:00:00+00:00
+S00409,sample,https://example.com/listing/S00409,475000.0,40.2,11823.96,2,0,2014,secondary,,53.1309,23.152526,,2026-11-25T05:00:00+00:00
+S00376,sample,https://example.com/listing/S00376,730000.0,63.4,11518.05,3,4,2006,secondary,Centrum,,,,2026-11-23T00:00:00+00:00
+S00295,sample,https://example.com/listing/S00295,595000.0,61.3,9712.35,3,2,2013,secondary,Piaski,53.11923,23.150525,,2026-11-22T14:00:00+00:00
+S00281,sample,https://example.com/listing/S00281,668000.0,56.5,11821.21,2,1,2027,primary,Bojary,53.138031,23.183674,,2026-11-25T03:00:00+00:00
+S00357,sample,https://example.com/listing/S00357,227000.0,38.3,5921.94,2,5,1958,secondary,Dojlidy,,,,2026-11-29T11:00:00+00:00
+S00077,sample,https://example.com/listing/S00077,663000.0,64.0,10364.69,4,6,1990,secondary,Bojary,53.1302,23.173752,,2026-11-22T04:00:00+00:00
+S00462,sample,https://example.com/listing/S00462,394000.0,40.9,9627.57,3,5,2024,primary,,53.147191,23.133467,,2026-11-20T21:00:00+00:00
+S00416,sample,https://example.com/listing/S00416,657000.0,72.1,9111.28,3,4,1999,secondary,Białostoczek,53.146708,23.157782,,2026-11-30T11:00:00+00:00
+S00212,sample,https://example.com/listing/S00212,258000.0,33.7,7653.1,2,10,1964,secondary,Dziesięciny II,53.154713,23.11398,,2026-11-23T07:00:00+00:00
+S00102,sample,https://example.com/listing/S00102,398000.0,44.6,8924.82,1,4,2021,secondary,Piasta I,53.134331,23.196282,,2026-11-20T15:00:00+00:00
+S00335,sample,https://example.com/listing/S00335,828000.0,85.5,9680.66,5,2,2016,secondary,Piaski,53.116714,23.151457,,2026-11-29T13:00:00+00:00
+S00476,sample,https://example.com/listing/S00476,465000.0,43.4,10704.4,1,3,2024,primary,Piaski,53.126034,23.158853,,2026-11-20T06:00:00+00:00
+S00337,sample,https://example.com/listing/S00337,460000.0,45.4,10135.33,2,3,2016,secondary,Sienkiewicza,53.14297,23.168809,,2026-11-25T20:00:00+00:00
+S00441,sample,https://example.com/listing/S00441,654000.0,65.0,10057.67,3,3,2007,secondary,,53.141277,23.167194,,2026-11-20T05:00:00+00:00
+S00174,sample,https://example.com/listing/S00174,807000.0,78.7,10251.03,4,2,1992,secondary,,53.139014,23.185049,,2026-11-29T03:00:00+00:00
+S00003,sample,https://example.com/listing/S00003,599000.0,58.8,10191.51,3,0,1991,secondary,Wygoda,53.136583,23.232649,,2026-11-24T11:00:00+00:00
+S00334,sample,https://example.com/listing/S00334,876000.0,81.0,10812.84,4,3,1987,secondary,Sienkiewicza,53.141407,23.166773,,2026-11-20T11:00:00+00:00
+S00410,sample,https://example.com/listing/S00410,301000.0,40.6,7406.98,2,8,2004,secondary,,53.144402,23.082953,,2026-11-19T12:00:00+00:00
+S00071,sample,https://example.com/listing/S00071,634000.0,58.1,10912.34,3,4,2025,primary,Nowe Miasto,53.096252,23.125373,,2026-11-25T08:00:00+00:00
+S00210,sample,https://example.com/listing/S00210,489000.0,69.8,7004.99,4,8,1951,secondary,,53.155741,23.111443,,2026-11-30T00:00:00+00:00
+S00064,sample,https://example.com/listing/S00064,481000.0,51.9,9265.56,2,3,1952,secondary,Nowe miasto,,,,2026-11-22T11:00:00+00:00
+S00385,sample,https://example.com/listing/S00385,480000.0,47.1,10191.71,2,3,2010,secondary,Bojary,53.137321,23.183423,,2026-11-22T12:00:00+00:00
+S00094,sample,https://example.com/listing/S00094,418000.0,53.4,7828.09,3,3,2025,primary,Dojlidy,,,,2026-11-21T23:00:00+00:00
+S00486,sample,https://example.com/listing/S00486,972000.0,30.9,31498.12,1,2,2022,secondary,Bojary,53.138194,23.183399,,2026-11-22T08:00:00+00:00
+S00186,sample,https://example.com/listing/S00186,417000.0,48.1,8666.35,2,3,1995,secondary,Dojlidy Górne,53.100505,23.233227,,2026-11-28T22:00:00+00:00
+S00034,sample,https://example.com/listing/S00034,171000.0,18.0,9500.0,1,0,1999,secondary,,,,,2026-11-21T17:00:00+00:00
+S00078,sample,https://example.com/listing/S00078,430000.0,64.0,6718.33,4,7,1978,secondary,,53.156155,23.111579,,2026-11-30T11:00:00+00:00
+S00001,sample,https://example.com/listing/S00001,578000.0,55.5,10413.57,2,1,1993,secondary,Sienkiewicza,53.138843,23.16011,,2026-11-18T01:00:00+00:00
+S00012,sample,https://example.com/listing/S00012,349000.0,38.7,9010.12,2,9,2001,secondary,Nowe miasto,,,,2026-11-30T03:00:00+00:00
+S00416,sample,https://example.com/listing/S00416,657000.0,72.1,9111.28,3,4,1999,secondary,Białostoczek,53.146708,23.157782,,2026-11-30T11:00:00+00:00
+S00023,sample,https://example.com/listing/S00023,696000.0,65.3,10660.63,2,4,2027,primary,Nowe Miasto,53.107815,23.089907,,2026-11-25T12:00:00+00:00
+S00073,sample,https://example.com/listing/S00073,502000.0,64.5,7780.64,4,0,1978,secondary,Słoneczny Stok,,,,2026-11-20T03:00:00+00:00
+S00183,sample,https://example.com/listing/S00183,425000.0,52.6,8082.06,2,0,2019,secondary,,53.118028,23.094878,,2026-11-30T02:00:00+00:00
+S00132,sample,https://example.com/listing/S00132,493000.0,56.9,8661.16,3,0,2027,primary,,53.157527,23.111802,,2026-11-20T22:00:00+00:00
+S00411,sample,https://example.com/listing/S00411,593000.0,52.5,11297.63,3,1,2024,primary,,53.111951,23.098529,,2026-11-17T16:00:00+00:00
+S00194,sample,https://example.com/listing/S00194,637000.0,72.2,8819.34,3,0,1999,secondary,Antoniuk,,,,2026-11-23T14:00:00+00:00
+S00056,sample,https://example.com/listing/S00056,538000.0,60.5,8890.03,2,3,1998,secondary,Kawaleryjskie,53.116829,23.143971,,2026-11-17T22:00:00+00:00
+S00149,sample,https://example.com/listing/S00149,388000.0,38.3,10132.92,1,2,2027,primary,Nowe Miasto,53.090531,23.115716,,2026-11-19T17:00:00+00:00
+S00019,sample,https://example.com/listing/S00019,393000.0,44.7,8800.06,2,2,2015,secondary,,53.110625,23.112547,,2026-11-27T00:00:00+00:00
+S00205,sample,https://example.com/listing/S00205,565000.0,51.1,11055.3,3,0,2015,secondary,,53.138742,23.183481,,2026-11-21T17:00:00+00:00
+S00079,sample,https://example.com/listing/S00079,694000.0,73.8,9408.47,4,4,1956,secondary,,53.137441,23.088452,,2026-11-23T21:00:00+00:00
+S00385,sample,https://example.com/listing/S00385,480000.0,47.1,10191.71,2,3,2010,secondary,Bojary,53.137321,23.183423,,2026-11-22T12:00:00+00:00
+S00263,sample,https://example.com/listing/S00263,415000.0,63.2,6563.56,3,1,1985,secondary,,53.131354,23.075065,,2026-11-21T00:00:00+00:00
+S00324,sample,https://example.com/listing/S00324,270000.0,27.3,9872.39,1,0,2025,primary,,,,,2026-11-27T11:00:00+00:00
+S00484,sample,https://example.com/listing/S00484,796000.0,73.8,10781.63,4,3,2027,primary,Bojary,53.132901,23.177607,,2026-11-22T15:00:00+00:00
+S00080,sample,https://example.com/listing/S00080,531000.0,47.4,11200.84,2,8,2026,primary,Wygoda,53.148146,23.173371,,2026-11-21T18:00:00+00:00
+S00040,sample,https://example.com/listing/S00040,569000.0,44.6,12755.73,2,10,2004,secondary,,53.128458,23.160619,,2026-11-23T23:00:00+00:00
+S00452,sample,https://example.com/listing/S00452,401000.0,49.5,8107.17,2,1,2024,primary,Piasta I,53.136503,23.185963,,2026-11-26T03:00:00+00:00
+S00047,sample,https://example.com/listing/S00047,461000.0,51.3,8978.84,2,0,1971,secondary,Bema,53.118984,23.144348,,2026-11-29T01:00:00+00:00
+S00239,sample,https://example.com/listing/S00239,1029000.0,117.0,8793.39,5,2,2025,primary,Słoneczny Stok,53.129058,23.111471,,2026-11-28T10:00:00+00:00
+S00392,sample,https://example.com/listing/S00392,768000.0,89.6,8573.2,4,1,1980,secondary,Mickiewicza,,,,2026-11-22T14:00:00+00:00
+S00353,sample,https://example.com/listing/S00353,451000.0,45.1,9990.4,3,4,1989,secondary,Piaski,,,,2026-11-25T00:00:00+00:00
+S00342,sample,https://example.com/listing/S00342,283000.0,27.0,10483.65,1,4,1976,secondary,Nowe Miasto,53.110039,23.101624,,2026-11-24T02:00:00+00:00
+S00278,sample,https://example.com/listing/S00278,693000.0,78.7,8807.38,3,3,2027,primary,Nowe Miasto,53.110843,23.130595,,2026-11-18T15:00:00+00:00
+S00291,sample,https://example.com/listing/S00291,503000.0,48.8,10306.09,2,3,2024,primary,Jaroszówka,53.168952,23.163329,,2026-11-17T22:00:00+00:00
+S00318,sample,https://example.com/listing/S00318,378000.0,45.7,8275.2,3,2,1995,secondary,Antoniuk,53.143694,23.136167,,2026-11-17T05:00:00+00:00
+S00305,sample,https://example.com/listing/S00305,717000.0,79.9,8976.03,3,2,2026,primary,Białostoczek,53.151463,23.156347,,2026-11-24T20:00:00+00:00
+S00269,sample,https://example.com/listing/S00269,574000.0,58.5,9808.86,2,3,2020,secondary,Nowe Miasto,53.092828,23.125945,,2026-11-26T22:00:00+00:00
+S00070,sample,https://example.com/listing/S00070,466000.0,47.5,9803.48,2,8,2024,primary,Młodych,53.132648,23.116591,,2026-11-19T04:00:00+00:00
+S00456,sample,https://example.com/listing/S00456,682000.0,65.1,10471.32,3,1,1984,secondary,,53.14323,23.171569,,2026-11-23T19:00:00+00:00
+S00466,sample,https://example.com/listing/S00466,286000.0,26.8,10687.09,2,1,1996,secondary,Centrum,53.135017,23.160766,,2026-11-20T05:00:00+00:00
+S00155,sample,https://example.com/listing/S00155,703000.0,77.5,9067.0,4,10,1979,secondary,Bojary,53.133198,23.178714,,2026-11-25T05:00:00+00:00
+S00083,sample,https://example.com/listing/S00083,554000.0,56.3,9838.96,3,2,1983,secondary,Wygoda,53.136864,23.209953,,2026-11-18T06:00:00+00:00
+S00478,sample,https://example.com/listing/S00478,590000.0,55.3,10669.0,3,5,1983,secondary,,53.117478,23.172061,,2026-11-24T04:00:00+00:00
+S00173,sample,https://example.com/listing/S00173,978000.0,102.3,9563.24,5,5,2006,secondary,Bema,53.117885,23.129451,,2026-11-25T05:00:00+00:00
+S00322,sample,https://example.com/listing/S00322,285000.0,40.3,7063.82,2,4,1982,secondary,Bema,53.119822,23.128602,,2026-11-29T16:00:00+00:00
+S00091,sample,https://example.com/listing/S00091,308000.0,29.9,10292.04,1,5,2024,primary,,,,,2026-11-29T02:00:00+00:00
+S00181,sample,https://example.com/listing/S00181,354000.0,34.1,10379.51,1,9,2027,primary,,53.121805,23.112039,,2026-11-30T14:00:00+00:00
+S00415,sample,https://example.com/listing/S00415,697000.0,74.9,9310.79,3,3,1975,secondary,,53.141902,23.124104,,2026-11-20T09:00:00+00:00
+S00313,sample,https://example.com/listing/S00313,382000.0,52.4,7290.18,2,5,1954,secondary,Leśna Dolina,53.128298,23.095367,,2026-11-29T15:00:00+00:00
+S00279,sample,https://example.com/listing/S00279,496000.0,55.2,8983.67,3,4,2027,primary,,53.130754,23.199607,,2026-11-23T13:00:00+00:00
+S00382,sample,https://example.com/listing/S00382,381000.0,41.6,9166.91,2,2,2020,secondary,Leśna Dolina,53.133155,23.085351,,2026-11-28T09:00:00+00:00
+S00473,sample,https://example.com/listing/S00473,464000.0,49.4,9384.39,1,10,2024,primary,Mickiewicza,,,,2026-11-24T04:00:00+00:00
+S00363,sample,https://example.com/listing/S00363,446000.0,43.7,10210.88,2,2,2026,primary,Bacieczki,53.153529,23.100464,,2026-11-26T04:00:00+00:00
+S00325,sample,https://example.com/listing/S00325,461000.0,41.1,11221.87,1,10,2026,primary,Bojary,53.136284,23.167276,,2026-11-20T14:00:00+00:00
+S00432,sample,https://example.com/listing/S00432,265000.0,39.9,6635.06,2,2,1964,secondary,Dojlidy,53.087996,23.186092,,2026-11-17T03:00:00+00:00
+S00348,sample,https://example.com/listing/S00348,450000.0,70.6,6370.56,5,1,1951,secondary,,53.139936,23.135633,,2026-11-18T23:00:00+00:00
+S00087,sample,https://example.com/listing/S00087,1274000.0,112.6,11312.31,5,2,2026,primary,Piaski,53.12026,23.15456,,2026-11-21T15:00:00+00:00
+S00076,sample,https://example.com/listing/S00076,476000.0,67.0,7101.29,3,3,2017,secondary,,53.155506,23.123773,,2026-11-19T22:00:00+00:00
+S00439,sample,https://example.com/listing/S00439,369000.0,45.1,8181.75,4,4,1979,secondary,,53.115031,23.216487,,2026-11-18T23:00:00+00:00
+S00016,sample,https://example.com/listing/S00016,738000.0,76.3,9667.4,4,7,1985,secondary,Sienkiewicza,53.141452,23.159484,,2026-11-30T23:00:00+00:00
+S00250,sample,https://example.com/listing/S00250,383000.0,51.4,7450.72,2,1,2021,secondary,,53.156621,23.128606,,2026-11-24T10:00:00+00:00
+S00434,sample,https://example.com/listing/S00434,564000.0,65.1,8657.86,2,3,1973,secondary,Sienkiewicza,53.142731,23.172043,,2026-11-29T20:00:00+00:00
+S00020,sample,https://example.com/listing/S00020,319000.0,34.9,9129.94,1,0,1993,secondary,Wysoki Stoczek,,,,2026-11-22T16:00:00+00:00
+S00323,sample,https://example.com/listing/S00323,343000.0,30.2,11362.67,1,3,1985,secondary,Bojary,53.131245,23.173535,,2026-11-27T16:00:00+00:00
+S00333,sample,https://example.com/listing/S00333,814000.0,94.3,8634.36,4,4,1979,secondary,,53.12771,23.109246,,2026-11-26T05:00:00+00:00
+S00057,sample,https://example.com/listing/S00057,489000.0,66.4,7361.56,4,0,2025,primary,Antoniuk,53.141201,23.12982,,2026-11-19T02:00:00+00:00
+S00302,sample,https://example.com/listing/S00302,511000.0,47.1,10858.44,2,4,1981,secondary,Centrum,53.128347,23.169671,,2026-11-18T18:00:00+00:00
+S00230,sample,https://example.com/listing/S00230,840000.0,67.3,12483.58,3,2,2026,primary,Wygoda,53.144132,23.171271,,2026-11-22T11:00:00+00:00
+S00332,sample,https://example.com/listing/S00332,744000.0,63.6,11695.86,3,4,2005,secondary,Centrum,53.134004,23.144596,,2026-11-30T18:00:00+00:00
+S00133,sample,https://example.com/listing/S00133,638000.0,75.4,8461.78,5,4,1976,secondary,,53.13517,23.226423,,2026-11-25T16:00:00+00:00
+S00138,sample,https://example.com/listing/S00138,488000.0,61.6,7916.68,3,3,2020,secondary,Dziesięciny I,53.156223,23.135885,,2026-11-18T16:00:00+00:00
+S00424,sample,https://example.com/listing/S00424,664000.0,74.5,8912.5,3,1,2027,primary,Nowe Miasto,53.119094,23.121573,,2026-11-23T04:00:00+00:00
+S00336,sample,https://example.com/listing/S00336,405000.0,43.9,9226.23,2,3,1995,secondary,Wygoda,53.137718,23.211388,,2026-11-22T11:00:00+00:00
+S00026,sample,https://example.com/listing/S00026,399000.0,49.8,8017.66,2,3,2024,primary,Leśna Dolina,53.133805,23.082938,,2026-11-26T10:00:00+00:00
+S00465,sample,https://example.com/listing/S00465,406000.0,46.2,8792.67,3,1,2024,primary,Dziesięciny I,53.149166,23.121508,,2026-11-20T21:00:00+00:00
+S00282,sample,https://example.com/listing/S00282,512000.0,47.4,10805.48,2,10,2002,secondary,Bojary,53.136495,23.170621,,2026-11-30T07:00:00+00:00
+S00248,sample,https://example.com/listing/S00248,395000.0,44.0,8972.74,2,2,2026,primary,Antoniuk,53.138806,23.135685,,2026-11-24T06:00:00+00:00
+S00238,sample,https://example.com/listing/S00238,334000.0,30.2,11069.11,1,0,2015,secondary,,53.140107,23.157324,,2026-11-18T05:00:00+00:00
+S00118,sample,https://example.com/listing/S00118,725000.0,69.0,10513.34,2,3,1979,secondary,Wygoda,53.131485,23.215094,,2026-11-20T00:00:00+00:00
+S00043,sample,https://example.com/listing/S00043,590000.0,62.0,9521.23,3,7,2027,primary,,53.158041,23.119061,,2026-11-29T01:00:00+00:00
+S00221,sample,https://example.com/listing/S00221,467000.0,60.1,7774.52,3,8,1999,secondary,Starosielce,53.124057,23.083094,,2026-11-28T02:00:00+00:00
+S00177,sample,https://example.com/listing/S00177,253000.0,26.1,9705.14,1,2,2026,primary,Leśna Dolina,53.138698,23.103525,,2026-11-20T11:00:00+00:00
+S00321,sample,https://example.com/listing/S00321,889000.0,92.4,9624.69,4,5,2027,primary,Piaski,,,,2026-11-17T11:00:00+00:00
+S00154,sample,https://example.com/listing/S00154,523000.0,73.4,7125.85,3,2,2025,primary,Zawady,,,,2026-11-23T17:00:00+00:00
+S00232,sample,https://example.com/listing/S00232,462000.0,54.0,8556.93,3,2,2025,primary,Bacieczki,53.154894,23.106299,,2026-11-27T03:00:00+00:00
+S00228,sample,https://example.com/listing/S00228,546000.0,53.1,10279.56,2,7,2025,primary,Wygoda,53.145598,23.173982,,2026-11-23T10:00:00+00:00
+S00418,sample,https://example.com/listing/S00418,279000.0,23.5,11868.09,1,0,2024,primary,,53.122894,23.154335,,2026-11-20T09:00:00+00:00
+S00204,sample,https://example.com/listing/S00204,434000.0,59.3,7314.32,2,2,2004,secondary,Wysoki Stoczek,53.146182,23.117222,,2026-11-24T12:00:00+00:00
+S00127,sample,https://example.com/listing/S00127,362000.0,42.5,8514.25,1,2,2017,secondary,Zielone Wzgórza,53.118679,23.101004,,2026-11-25T07:00:00+00:00
+S00330,sample,https://example.com/listing/S00330,1249000.0,109.1,11453.33,5,0,2027,primary,Bojary,53.136748,23.173443,,2026-11-26T20:00:00+00:00
+S00032,sample,https://example.com/listing/S00032,435000.0,48.1,9040.98,2,7,2014,secondary,Skorupy,,,,2026-11-22T02:00:00+00:00
+S00114,sample,https://example.com/listing/S00114,843000.0,72.9,11564.88,3,1,2025,primary,Piaski,,,,2026-11-20T08:00:00+00:00
+S00471,sample,https://example.com/listing/S00471,301000.0,36.0,8354.28,2,0,1952,secondary,Skorupy,53.127635,23.189245,,2026-11-26T23:00:00+00:00
+S00272,sample,https://example.com/listing/S00272,391000.0,48.6,8038.69,2,9,1984,secondary,,53.115632,23.133311,,2026-11-26T20:00:00+00:00
+S00141,sample,https://example.com/listing/S00141,616000.0,83.5,7375.54,3,0,2011,secondary,Dojlidy,53.085922,23.201402,,2026-11-25T07:00:00+00:00
+S00058,sample,https://example.com/listing/S00058,247000.0,25.2,9804.57,1,4,2024,primary,Dziesięciny II,53.153945,23.118117,,2026-11-25T07:00:00+00:00
+S00193,sample,https://example.com/listing/S00193,309000.0,45.6,6780.21,2,8,1993,secondary,,53.114965,23.08786,,2026-11-24T01:00:00+00:00
+S00025,sample,https://example.com/listing/S00025,334000.0,42.5,7853.44,1,7,2025,primary,Młodych,53.13238,23.110816,,2026-11-19T00:00:00+00:00
+S00018,sample,https://example.com/listing/S00018,931000.0,92.9,10019.58,5,4,2027,primary,Skorupy,53.115762,23.214302,,2026-11-21T07:00:00+00:00
+S00266,sample,https://example.com/listing/S00266,632000.0,62.9,10047.59,3,9,2027,primary,Piasta II,,,,2026-11-30T14:00:00+00:00
+S00067,sample,https://example.com/listing/S00067,582000.0,77.6,7502.87,3,10,2016,secondary,Dziesięciny II,,,,2026-11-19T20:00:00+00:00
+S00209,sample,https://example.com/listing/S00209,444000.0,48.9,9079.46,2,6,1965,secondary,os. Piasta I,,,,2026-11-23T10:00:00+00:00
+S00480,sample,https://example.com/listing/S00480,518000.0,58.1,8916.14,2,4,1989,secondary,,53.158835,23.137674,,2026-11-24T02:00:00+00:00
+S00095,sample,https://example.com/listing/S00095,1096000.0,99.4,11021.18,4,0,1983,secondary,Bojary,53.134379,23.167977,,2026-11-29T03:00:00+00:00
+S00254,sample,https://example.com/listing/S00254,448000.0,41.1,10890.75,1,1,2014,secondary,Jaroszówka,53.162561,23.194441,,2026-11-17T20:00:00+00:00
+S00267,sample,https://example.com/listing/S00267,399000.0,41.3,9658.47,2,4,2024,primary,Skorupy,53.119597,23.211565,,2026-11-19T22:00:00+00:00
+S00024,sample,https://example.com/listing/S00024,612000.0,63.0,9714.13,3,0,1971,secondary,Dojlidy,53.098604,23.190347,,2026-11-25T19:00:00+00:00
+S00223,sample,https://example.com/listing/S00223,453000.0,56.1,8071.16,3,1,1977,secondary,Kawaleryjskie,53.107199,23.132552,,2026-11-18T00:00:00+00:00
+S00262,sample,https://example.com/listing/S00262,370000.0,37.9,9759.87,2,1,2021,secondary,,53.105161,23.130538,,2026-11-30T08:00:00+00:00
+S00427,sample,https://example.com/listing/S00427,634000.0,70.5,8994.14,3,2,2009,secondary,Mickiewicza,53.116172,23.175418,,2026-11-30T02:00:00+00:00
+S00006,sample,https://example.com/listing/S00006,562000.0,62.9,8927.8,2,7,2006,secondary,Nowe Miasto,53.106563,23.115928,,2026-11-30T14:00:00+00:00
+S00117,sample,https://example.com/listing/S00117,688000.0,84.4,8149.36,3,2,2016,secondary,Słoneczny Stok,53.127215,23.100187,,2026-11-29T10:00:00+00:00
+S00046,sample,https://example.com/listing/S00046,381000.0,51.0,7475.84,2,3,1964,secondary,słoneczny stok,,,,2026-11-19T04:00:00+00:00
+S00017,sample,https://example.com/listing/S00017,762000.0,65.2,11680.55,2,3,2027,primary,Śródmieście,,,,2026-11-26T16:00:00+00:00
+S00463,sample,https://example.com/listing/S00463,476000.0,60.5,7865.33,3,1,2025,primary,Bacieczki,53.148185,23.075365,,2026-11-22T09:00:00+00:00
+S00358,sample,https://example.com/listing/S00358,403000.0,41.1,9801.66,2,6,1954,secondary,,53.097988,23.129315,,2026-11-21T08:00:00+00:00
+S00004,sample,https://example.com/listing/S00004,485000.0,39.6,12247.96,2,2,2026,primary,,53.132809,23.179313,,2026-11-19T18:00:00+00:00
+S00219,sample,https://example.com/listing/S00219,496000.0,63.3,7839.17,4,3,2025,primary,,53.143684,23.132756,,2026-11-27T00:00:00+00:00
+S00406,sample,https://example.com/listing/S00406,287000.0,32.5,8826.02,1,3,2000,secondary,Dziesięciny I,53.150028,23.125672,,2026-11-26T05:00:00+00:00
+S00061,sample,https://example.com/listing/S00061,603000.0,69.2,8714.43,3,4,2023,secondary,Słoneczny Stok,53.13574,23.104958,,2026-11-23T08:00:00+00:00
+S00111,sample,https://example.com/listing/S00111,472000.0,46.4,10182.62,2,0,1978,secondary,,53.109951,23.155021,,2026-11-19T14:00:00+00:00
+S00319,sample,https://example.com/listing/S00319,441000.0,55.1,7998.61,2,0,1959,secondary,Młodych,53.132184,23.113291,,2026-11-23T16:00:00+00:00
+S00429,sample,https://example.com/listing/S00429,936000.0,104.7,8937.86,4,0,2026,primary,,53.112932,23.142995,,2026-11-30T05:00:00+00:00
+S00030,sample,https://example.com/listing/S00030,280000.0,27.4,10231.07,2,4,1994,secondary,,53.120289,23.213998,,2026-11-20T08:00:00+00:00
+S00438,sample,https://example.com/listing/S00438,524000.0,42.8,12234.27,1,2,2001,secondary,Centrum,53.135087,23.150378,,2026-11-19T09:00:00+00:00
+S00472,sample,https://example.com/listing/S00472,781000.0,80.2,9741.01,4,0,2002,secondary,Antoniuk,53.139236,23.12722,,2026-11-28T23:00:00+00:00
+S00027,sample,https://example.com/listing/S00027,544000.0,59.0,9222.45,3,6,2021,secondary,,53.155856,23.124842,,2026-11-23T14:00:00+00:00
+S00008,sample,https://example.com/listing/S00008,443000.0,55.1,8046.22,3,2,2024,primary,Dziesięciny II,53.154081,23.111263,,2026-11-21T07:00:00+00:00
+S00454,sample,https://example.com/listing/S00454,718000.0,80.4,8935.54,3,11,2027,primary,Dziesięciny I,53.158158,23.147767,,2026-11-29T18:00:00+00:00
+S00109,sample,https://example.com/listing/S00109,895000.0,106.8,8380.78,5,4,2025,primary,,53.153972,23.105403,,2026-11-29T06:00:00+00:00
+S00038,sample,https://example.com/listing/S00038,283000.0,33.2,8516.04,2,7,1960,secondary,Wysoki Stoczek,53.14555,23.109434,,2026-11-29T03:00:00+00:00
+S00158,sample,https://example.com/listing/S00158,411000.0,49.0,8379.73,2,0,1966,secondary,Młodych,53.131112,23.114682,,2026-11-20T08:00:00+00:00
+S00490,sample,https://example.com/listing/S00490,134000.0,35.5,3776.01,2,3,2014,secondary,Przydworcowe,53.132664,23.136241,,2026-11-18T23:00:00+00:00
+S00119,sample,https://example.com/listing/S00119,380000.0,41.8,9082.85,2,4,2025,primary,,53.15447,23.155944,,2026-11-29T12:00:00+00:00
+S00115,sample,https://example.com/listing/S00115,320000.0,50.4,6353.05,2,2,1957,secondary,Bema,53.114479,23.132053,,2026-11-27T16:00:00+00:00
+S00176,sample,https://example.com/listing/S00176,359000.0,42.6,8426.31,2,6,1950,secondary,Dziesięciny II,53.153238,23.109237,,2026-11-17T05:00:00+00:00
+S00374,sample,https://example.com/listing/S00374,581000.0,65.0,8935.92,3,2,1997,secondary,Piasta II,53.128933,23.176257,,2026-11-26T06:00:00+00:00
+S00182,sample,https://example.com/listing/S00182,434000.0,57.1,7602.84,2,1,2025,primary,Bacieczki,53.150402,23.093451,,2026-11-25T18:00:00+00:00
+S00145,sample,https://example.com/listing/S00145,438000.0,42.4,10338.65,2,2,2025,primary,Nowe Miasto,53.114417,23.108577,,2026-11-18T08:00:00+00:00
+S00370,sample,https://example.com/listing/S00370,586000.0,68.1,8609.26,3,0,1960,secondary,os. Piasta I,,,,2026-11-26T20:00:00+00:00
+S00391,sample,https://example.com/listing/S00391,448000.0,55.6,8063.7,3,6,2018,secondary,Zielone Wzgórza,53.12134,23.113765,,2026-11-27T00:00:00+00:00
+S00196,sample,https://example.com/listing/S00196,598000.0,70.9,8429.26,3,1,1961,secondary,Białostoczek,,,,2026-11-22T04:00:00+00:00
+S00405,sample,https://example.com/listing/S00405,908000.0,88.2,10298.34,4,6,1989,secondary,Kawaleryjskie,53.109736,23.131876,,2026-11-20T21:00:00+00:00
+S00276,sample,https://example.com/listing/S00276,489000.0,58.0,8425.98,2,0,2024,primary,Starosielce,53.117979,23.083307,,2026-11-24T00:00:00+00:00
+S00455,sample,https://example.com/listing/S00455,684000.0,77.4,8838.35,3,0,1965,secondary,,53.11812,23.121224,,2026-11-29T16:00:00+00:00
+S00142,sample,https://example.com/listing/S00142,294000.0,38.8,7572.93,2,4,1998,secondary,Bacieczki,53.150422,23.089337,,2026-11-18T01:00:00+00:00
+S00366,sample,https://example.com/listing/S00366,439000.0,52.3,8398.96,2,2,1976,secondary,,53.122539,23.117579,,2026-11-28T18:00:00+00:00
+S00068,sample,https://example.com/listing/S00068,647000.0,66.4,9747.81,2,2,2024,primary,Bema,53.118352,23.143379,,2026-11-22T12:00:00+00:00
+S00211,sample,https://example.com/listing/S00211,735000.0,60.9,12075.73,2,11,2024,primary,,53.133363,23.157681,,2026-11-27T12:00:00+00:00
+S00169,sample,https://example.com/listing/S00169,570000.0,53.0,10762.14,2,6,1953,secondary,centrum,,,,2026-11-18T12:00:00+00:00
+S00294,sample,https://example.com/listing/S00294,364000.0,31.3,11617.36,2,9,2024,primary,Nowe Miasto,53.09574,23.128489,,2026-11-22T01:00:00+00:00
+S00376,sample,https://example.com/listing/S00376,730000.0,63.4,11518.05,3,4,2006,secondary,Centrum,,,,2026-11-23T00:00:00+00:00
+S00401,sample,https://example.com/listing/S00401,596000.0,63.1,9441.3,3,4,2025,primary,Dziesięciny II,53.151647,23.110817,,2026-11-27T09:00:00+00:00
+S00273,sample,https://example.com/listing/S00273,780000.0,65.8,11847.64,3,0,2027,primary,Śródmieście,,,,2026-11-26T10:00:00+00:00
+S00110,sample,https://example.com/listing/S00110,687000.0,77.7,8846.27,4,7,2000,secondary,,,,,2026-11-24T21:00:00+00:00
+S00249,sample,https://example.com/listing/S00249,321000.0,30.9,10390.98,1,1,2026,primary,Kawaleryjskie,,,,2026-11-27T01:00:00+00:00
+S00146,sample,https://example.com/listing/S00146,737000.0,74.5,9888.79,3,1,1997,secondary,,53.12507,23.178577,,2026-11-28T04:00:00+00:00
+S00093,sample,https://example.com/listing/S00093,361000.0,40.1,9001.95,3,1,2025,primary,Antoniuk,53.142682,23.131464,,2026-11-23T17:00:00+00:00
+S00153,sample,https://example.com/listing/S00153,507000.0,58.3,8703.34,2,0,2026,primary,Nowe Miasto,53.103165,23.131295,,2026-11-23T09:00:00+00:00
+S00368,sample,https://example.com/listing/S00368,436000.0,41.8,10434.1,2,8,2027,primary,Sienkiewicza,53.140113,23.16533,,2026-11-25T08:00:00+00:00
+S00468,sample,https://example.com/listing/S00468,689000.0,75.3,9148.71,3,0,2024,primary,Wysoki Stoczek,53.145361,23.116269,,2026-11-21T06:00:00+00:00
+S00084,sample,https://example.com/listing/S00084,829000.0,84.1,9854.36,4,1,1989,secondary,Wysoki Stoczek,53.147855,23.103792,,2026-11-27T10:00:00+00:00
+S00246,sample,https://example.com/listing/S00246,443000.0,53.6,8270.15,2,6,2021,secondary,Bagnówka,,,,2026-11-25T04:00:00+00:00
+S00166,sample,https://example.com/listing/S00166,421000.0,52.1,8084.86,2,3,2025,primary,,,,,2026-11-26T02:00:00+00:00
+S00164,sample,https://example.com/listing/S00164,560000.0,55.8,10041.71,3,1,2013,secondary,Wysoki Stoczek,53.141547,23.113884,,2026-11-26T04:00:00+00:00
+S00200,sample,https://example.com/listing/S00200,671000.0,75.0,8945.85,4,0,1992,secondary,Bema,53.115651,23.129928,,2026-11-25T09:00:00+00:00
+S00229,sample,https://example.com/listing/S00229,301000.0,33.9,8869.9,2,2,2025,primary,,53.107412,23.214997,,2026-11-21T00:00:00+00:00
+S00075,sample,https://example.com/listing/S00075,545000.0,53.9,10112.17,2,0,2024,primary,Wysoki Stoczek,53.143488,23.127096,,2026-11-24T12:00:00+00:00
+S00479,sample,https://example.com/listing/S00479,423000.0,47.3,8936.85,2,3,1993,secondary,Nowe Miasto,53.113893,23.111554,,2026-11-25T01:00:00+00:00
+S00359,sample,https://example.com/listing/S00359,515000.0,51.2,10061.58,2,0,2025,primary,Białostoczek,53.143016,23.151592,,2026-11-25T03:00:00+00:00
+S00251,sample,https://example.com/listing/S00251,403000.0,65.1,6188.06,3,0,1976,secondary,Zawady,53.177236,23.077122,,2026-11-24T08:00:00+00:00
+S00120,sample,https://example.com/listing/S00120,466000.0,55.5,8395.68,3,4,1982,secondary,Kawaleryjskie,53.105492,23.146105,,2026-11-25T22:00:00+00:00
+S00311,sample,https://example.com/listing/S00311,866000.0,91.8,9437.11,4,3,2005,secondary,,53.125986,23.182743,,2026-11-27T02:00:00+00:00
+S00300,sample,https://example.com/listing/S00300,666000.0,77.1,8637.3,4,2,1957,secondary,,53.131004,23.089337,,2026-11-26T04:00:00+00:00
+S00256,sample,https://example.com/listing/S00256,289000.0,26.2,11039.61,1,4,2025,primary,,53.129256,23.143995,,2026-11-25T08:00:00+00:00
+S00355,sample,https://example.com/listing/S00355,267000.0,24.6,10875.75,1,3,2026,primary,Wygoda,53.1489,23.1902,,2026-11-17T07:00:00+00:00
+S00400,sample,https://example.com/listing/S00400,469000.0,48.4,9696.98,2,1,2024,primary,Kawaleryjskie,,,,2026-11-25T08:00:00+00:00
+S00226,sample,https://example.com/listing/S00226,232000.0,26.4,8779.61,1,2,1990,secondary,Słoneczny Stok,53.129526,23.109651,,2026-11-22T17:00:00+00:00
+S00354,sample,https://example.com/listing/S00354,512000.0,54.1,9471.79,2,6,2025,primary,,53.130741,23.192334,,2026-11-20T11:00:00+00:00
+S00235,sample,https://example.com/listing/S00235,410000.0,40.2,10209.82,2,4,2021,secondary,Sienkiewicza,53.14177,23.169793,,2026-11-24T02:00:00+00:00
+S00383,sample,https://example.com/listing/S00383,284000.0,33.8,8410.94,1,5,1960,secondary,Wygoda,53.146378,23.191068,,2026-11-21T18:00:00+00:00
+S00275,sample,https://example.com/listing/S00275,455000.0,48.1,9464.38,4,7,2014,secondary,Mickiewicza,53.115496,23.162336,,2026-11-25T14:00:00+00:00
+S00037,sample,https://example.com/listing/S00037,587000.0,52.3,11214.62,3,2,2024,primary,Białostoczek,53.151108,23.165838,,2026-11-29T00:00:00+00:00
+S00197,sample,https://example.com/listing/S00197,662000.0,72.1,9175.86,3,2,2024,primary,,53.109876,23.113104,,2026-11-27T01:00:00+00:00
+S00140,sample,https://example.com/listing/S00140,422000.0,53.7,7857.86,3,5,2027,primary,Dojlidy Górne,53.102991,23.233001,,2026-11-23T01:00:00+00:00
+S00365,sample,https://example.com/listing/S00365,151000.0,18.0,8388.89,2,11,1997,secondary,Młodych,53.130823,23.123486,,2026-11-23T12:00:00+00:00
+S00245,sample,https://example.com/listing/S00245,446000.0,42.7,10439.13,1,1,1955,secondary,Bojary,53.137582,23.179305,,2026-11-23T06:00:00+00:00
+S00440,sample,https://example.com/listing/S00440,596000.0,66.2,9008.95,4,4,2017,secondary,Leśna Dolina,53.139853,23.101929,,2026-11-28T15:00:00+00:00
+S00287,sample,https://example.com/listing/S00287,703000.0,66.1,10638.57,3,1,1975,secondary,Centrum,53.137326,23.153782,,2026-11-26T05:00:00+00:00
+S00060,sample,https://example.com/listing/S00060,288000.0,31.5,9143.25,1,0,1978,secondary,,53.150042,23.158821,,2026-11-24T03:00:00+00:00
+S00112,sample,https://example.com/listing/S00112,605000.0,58.3,10384.03,4,1,2024,primary,,53.118335,23.156861,,2026-11-27T09:00:00+00:00
+S00090,sample,https://example.com/listing/S00090,538000.0,59.8,8990.17,3,7,1951,secondary,Słoneczny Stok,53.127501,23.10509,,2026-11-20T12:00:00+00:00
+S00437,sample,https://example.com/listing/S00437,815000.0,68.0,11990.07,4,4,1961,secondary,Centrum,53.134974,23.140333,,2026-11-20T13:00:00+00:00
+S00007,sample,https://example.com/listing/S00007,448000.0,46.1,9720.75,2,4,1997,secondary,,53.10979,23.144166,,2026-11-21T17:00:00+00:00
+S00361,sample,https://example.com/listing/S00361,501000.0,43.4,11539.55,2,5,2027,primary,Kawaleryjskie,53.11397,23.137355,,2026-11-27T08:00:00+00:00
+S00347,sample,https://example.com/listing/S00347,390000.0,46.3,8420.81,3,0,1959,secondary,Nowe Miasto,53.090194,23.132165,,2026-11-18T03:00:00+00:00
+S00339,sample,https://example.com/listing/S00339,804000.0,99.3,8097.87,3,1,1962,secondary,Bojary,53.136557,23.17177,,2026-11-19T18:00:00+00:00
+S00159,sample,https://example.com/listing/S00159,489000.0,53.6,9128.54,3,2,2027,primary,,53.157382,23.110058,,2026-11-26T11:00:00+00:00
+S00151,sample,https://example.com/listing/S00151,459000.0,75.3,6096.09,3,0,2011,secondary,Starosielce,53.123081,23.083969,,2026-11-29T02:00:00+00:00
+S00178,sample,https://example.com/listing/S00178,667000.0,81.3,8206.18,4,2,1978,secondary,,53.129163,23.101367,,2026-11-28T04:00:00+00:00
+S00394,sample,https://example.com/listing/S00394,296000.0,29.6,9984.46,1,0,2025,primary,Mickiewicza,53.11882,23.163202,,2026-11-26T19:00:00+00:00
+S00185,sample,https://example.com/listing/S00185,845000.0,97.2,8694.96,5,2,1987,secondary,Mickiewicza,53.113667,23.167792,,2026-11-24T13:00:00+00:00
+S00450,sample,https://example.com/listing/S00450,511000.0,52.1,9807.37,2,7,2022,secondary,Nowe Miasto,53.086113,23.129586,,2026-11-28T16:00:00+00:00
+S00011,sample,https://example.com/listing/S00011,461000.0,48.2,9560.64,2,3,2012,secondary,Przydworcowe,53.125529,23.134282,,2026-11-29T14:00:00+00:00
+S00381,sample,https://example.com/listing/S00381,353000.0,32.6,10815.23,2,2,2025,primary,Białostoczek,53.156559,23.150585,,2026-11-25T06:00:00+00:00
+S00104,sample,https://example.com/listing/S00104,289000.0,37.4,7717.03,3,5,1998,secondary,Białostoczek,53.147542,23.166715,,2026-11-22T02:00:00+00:00
+S00082,sample,https://example.com/listing/S00082,533000.0,54.2,9840.97,2,6,2022,secondary,Wygoda,53.148753,23.194214,,2026-11-25T10:00:00+00:00
+S00039,sample,https://example.com/listing/S00039,411000.0,39.5,10393.65,2,6,2011,secondary,,53.134249,23.15827,,2026-11-21T23:00:00+00:00
+S00315,sample,https://example.com/listing/S00315,599000.0,51.6,11604.93,2,1,2027,primary,Nowe miasto,,,,2026-11-22T09:00:00+00:00
+S00168,sample,https://example.com/listing/S00168,747000.0,97.1,7692.58,5,0,2027,primary,,53.154166,23.234415,,2026-11-26T04:00:00+00:00
+S00470,sample,https://example.com/listing/S00470,322000.0,53.3,6039.79,3,0,1950,secondary,Starosielce,53.125972,23.073577,,2026-11-25T05:00:00+00:00
+S00297,sample,https://example.com/listing/S00297,325000.0,38.5,8431.17,2,1,2027,primary,,53.135604,23.098466,,2026-11-30T11:00:00+00:00
+S00475,sample,https://example.com/listing/S00475,518000.0,62.5,8291.85,3,6,1957,secondary,Zawady,,,,2026-11-18T03:00:00+00:00
+S00199,sample,https://example.com/listing/S00199,707000.0,72.7,9730.44,3,9,2026,primary,Bema,53.121013,23.135055,,2026-11-19T00:00:00+00:00
+S00298,sample,https://example.com/listing/S00298,779000.0,89.7,8679.78,4,4,2026,primary,Zielone Wzgórza,53.119922,23.107991,,2026-11-29T04:00:00+00:00
+S00417,sample,https://example.com/listing/S00417,477000.0,53.3,8955.13,2,2,1972,secondary,Przydworcowe,53.12297,23.143831,,2026-11-21T15:00:00+00:00
+S00147,sample,https://example.com/listing/S00147,670000.0,87.4,7663.0,4,4,1959,secondary,Młodych,53.132774,23.124844,,2026-11-22T03:00:00+00:00
+S00393,sample,https://example.com/listing/S00393,309000.0,33.4,9252.07,1,3,1972,secondary,Sienkiewicza,53.136811,23.160986,,2026-11-18T19:00:00+00:00
+S00148,sample,https://example.com/listing/S00148,506000.0,52.2,9695.03,3,1,2026,primary,Dziesięciny 2,,,,2026-11-29T13:00:00+00:00
+S00448,sample,https://example.com/listing/S00448,413000.0,47.5,8702.7,2,3,1975,secondary,,53.115917,23.118062,,2026-11-19T21:00:00+00:00
+S00288,sample,https://example.com/listing/S00288,570000.0,53.3,10700.81,2,1,2024,primary,Centrum,53.133367,23.16629,,2026-11-21T18:00:00+00:00
+S00124,sample,https://example.com/listing/S00124,542000.0,69.6,7785.76,3,0,2027,primary,Dziesięciny 1,,,,2026-11-19T08:00:00+00:00
+S00369,sample,https://example.com/listing/S00369,556000.0,61.5,9033.65,3,1,1973,secondary,,53.117961,23.17376,,2026-11-24T17:00:00+00:00
+S00097,sample,https://example.com/listing/S00097,618000.0,72.4,8537.01,3,0,2024,primary,Starosielce,,,,2026-11-22T23:00:00+00:00
+S00144,sample,https://example.com/listing/S00144,547000.0,67.5,8100.37,5,3,2025,primary,,53.141323,23.089383,,2026-11-30T14:00:00+00:00
+S00240,sample,https://example.com/listing/S00240,368000.0,47.0,7822.94,2,7,1973,secondary,Wysoki Stoczek,53.1428,23.118709,,2026-11-28T18:00:00+00:00
+S00443,sample,https://example.com/listing/S00443,601000.0,81.4,7384.06,3,1,1977,secondary,Słoneczny Stok,53.129078,23.10365,,2026-11-22T08:00:00+00:00
+S00098,sample,https://example.com/listing/S00098,252000.0,36.8,6852.98,2,1,1971,secondary,Starosielce,53.111606,23.089159,,2026-11-28T08:00:00+00:00
+S00408,sample,https://example.com/listing/S00408,597000.0,61.4,9728.64,4,3,2024,primary,Nowe Miasto,53.111886,23.127478,,2026-11-27T06:00:00+00:00
+S00123,sample,https://example.com/listing/S00123,572000.0,55.5,10307.75,2,4,2016,secondary,Bema,53.116857,23.131565,,2026-11-22T05:00:00+00:00
+S00184,sample,https://example.com/listing/S00184,615000.0,70.9,8674.63,4,4,2027,primary,,53.130373,23.108826,,2026-11-24T04:00:00+00:00
+S00203,sample,https://example.com/listing/S00203,609000.0,58.4,10421.03,3,2,1961,secondary,Mickiewicza,,,,2026-11-18T18:00:00+00:00
+S00247,sample,https://example.com/listing/S00247,299000.0,28.8,10386.29,1,2,2026,primary,,53.137821,23.132519,,2026-11-26T01:00:00+00:00
+S00306,sample,https://example.com/listing/S00306,220000.0,24.6,8942.17,2,2,2025,primary,,,,,2026-11-17T02:00:00+00:00
+S00299,sample,https://example.com/listing/S00299,422000.0,45.0,9387.93,2,1,1959,secondary,,53.136147,23.183472,,2026-11-23T21:00:00+00:00
+S00352,sample,https://example.com/listing/S00352,441000.0,37.5,11761.32,2,4,2027,primary,,53.1352,23.151815,,2026-11-22T00:00:00+00:00
+S00387,sample,https://example.com/listing/S00387,1011000.0,81.9,12338.76,4,3,2024,primary,Bojary,53.134364,23.168403,,2026-11-29T08:00:00+00:00
+S00396,sample,https://example.com/listing/S00396,335000.0,34.2,9799.39,1,1,2024,primary,,53.125213,23.111427,,2026-11-30T17:00:00+00:00
+S00285,sample,https://example.com/listing/S00285,465000.0,55.5,8383.05,3,2,1978,secondary,,53.099893,23.240452,,2026-11-19T19:00:00+00:00
+S00126,sample,https://example.com/listing/S00126,417000.0,32.1,12978.92,2,3,2027,primary,Centrum,53.128402,23.167953,,2026-11-23T01:00:00+00:00
+S00303,sample,https://example.com/listing/S00303,232000.0,35.9,6470.81,2,0,1980,secondary,,,,,2026-11-17T18:00:00+00:00
+S00224,sample,https://example.com/listing/S00224,345000.0,40.0,8622.15,3,1,2025,primary,Antoniuk,53.141537,23.131043,,2026-11-27T22:00:00+00:00
+S00419,sample,https://example.com/listing/S00419,247000.0,28.6,8624.31,2,0,1998,secondary,Antoniuk,53.141202,23.138186,,2026-11-18T15:00:00+00:00
+S00220,sample,https://example.com/listing/S00220,223000.0,27.4,8125.56,1,6,1987,secondary,Piasta I,53.130809,23.197594,,2026-11-24T13:00:00+00:00
+S00130,sample,https://example.com/listing/S00130,466000.0,48.8,9551.92,2,2,2003,secondary,Centrum,53.129939,23.169144,,2026-11-20T09:00:00+00:00
+S00421,sample,https://example.com/listing/S00421,356000.0,45.5,7825.52,2,6,1995,secondary,,53.146596,23.128035,,2026-11-22T08:00:00+00:00
+S00290,sample,https://example.com/listing/S00290,382000.0,40.6,9411.23,2,2,2026,primary,Białostoczek,53.151492,23.158596,,2026-11-20T03:00:00+00:00
+S00445,sample,https://example.com/listing/S00445,395000.0,36.1,10953.13,1,2,2018,secondary,Centrum,53.134062,23.156104,,2026-11-24T11:00:00+00:00
+S00377,sample,https://example.com/listing/S00377,608000.0,53.8,11302.65,2,1,2027,primary,,53.136521,23.230866,,2026-11-20T13:00:00+00:00
+S00292,sample,https://example.com/listing/S00292,545000.0,61.8,8820.1,3,6,1992,secondary,,53.127816,23.195511,,2026-11-20T06:00:00+00:00
+S00356,sample,https://example.com/listing/S00356,423000.0,35.9,11772.66,1,11,2024,primary,Bojary,,,,2026-11-28T08:00:00+00:00
+S00295,sample,https://example.com/listing/S00295,595000.0,61.3,9712.35,3,2,2013,secondary,Piaski,53.11923,23.150525,,2026-11-22T14:00:00+00:00
+S00397,sample,https://example.com/listing/S00397,394000.0,48.3,8151.86,4,0,2013,secondary,Młodych,,,,2026-11-17T09:00:00+00:00
+S00341,sample,https://example.com/listing/S00341,310000.0,42.4,7311.89,2,5,2024,primary,Dziesięciny II,53.154396,23.121125,,2026-11-28T22:00:00+00:00
+S00113,sample,https://example.com/listing/S00113,452000.0,43.8,10316.92,2,1,2012,secondary,Nowe Miasto,53.105829,23.127227,,2026-11-22T09:00:00+00:00
+S00180,sample,https://example.com/listing/S00180,311000.0,32.6,9550.9,1,3,1989,secondary,Przydworcowe,53.126905,23.135158,,2026-11-18T11:00:00+00:00
+S00308,sample,https://example.com/listing/S00308,794000.0,111.9,7094.72,4,8,1972,secondary,,53.149563,23.123888,,2026-11-19T21:00:00+00:00
+S00433,sample,https://example.com/listing/S00433,762000.0,83.0,9180.72,4,2,2022,secondary,Centrum,53.139853,23.156184,,2026-11-17T05:00:00+00:00
+S00488,sample,https://example.com/listing/S00488,1843000.0,61.5,29953.9,3,2,2000,secondary,Wygoda,,,,2026-11-22T06:00:00+00:00
+S00482,sample,https://example.com/listing/S00482,719000.0,97.8,7355.45,4,3,1959,secondary,,,,,2026-11-21T04:00:00+00:00
+S00423,sample,https://example.com/listing/S00423,512000.0,59.6,8596.73,2,6,1983,secondary,Sienkiewicza,53.139726,23.16889,,2026-11-30T06:00:00+00:00
+S00234,sample,https://example.com/listing/S00234,622000.0,60.2,10326.61,4,1,1968,secondary,Centrum,53.135406,23.14396,,2026-11-18T02:00:00+00:00
+S00312,sample,https://example.com/listing/S00312,775000.0,82.1,9434.49,4,0,2012,secondary,Piasta II,53.129256,23.180075,,2026-11-28T20:00:00+00:00
+S00165,sample,https://example.com/listing/S00165,347000.0,44.6,7784.03,2,3,2024,primary,Wysoki Stoczek,53.141751,23.105139,,2026-11-25T04:00:00+00:00
+S00137,sample,https://example.com/listing/S00137,671000.0,65.8,10191.08,3,10,1954,secondary,Piaski,,,,2026-11-19T16:00:00+00:00
+S00198,sample,https://example.com/listing/S00198,348000.0,35.0,9945.33,1,5,1991,secondary,Piasta II,53.128977,23.181709,,2026-11-30T11:00:00+00:00
+S00259,sample,https://example.com/listing/S00259,211000.0,23.9,8812.19,1,3,2024,primary,Antoniuk,53.141313,23.135313,,2026-11-22T20:00:00+00:00
+S00233,sample,https://example.com/listing/S00233,569000.0,61.6,9233.34,4,2,2025,primary,Piasta II,53.128772,23.18108,,2026-11-29T01:00:00+00:00
+S00116,sample,https://example.com/listing/S00116,494000.0,51.6,9572.49,1,0,2006,secondary,Piaski,53.126599,23.158672,,2026-11-24T15:00:00+00:00
+S00121,sample,https://example.com/listing/S00121,298000.0,28.0,10633.24,2,4,2024,primary,,53.115271,23.143757,,2026-11-24T10:00:00+00:00
+S00350,sample,https://example.com/listing/S00350,592000.0,47.9,12364.32,2,9,2026,primary,Nowe Miasto,53.087751,23.129859,,2026-11-22T18:00:00+00:00
+S00225,sample,https://example.com/listing/S00225,681000.0,63.6,10713.75,4,4,2024,primary,Antoniuk,53.144124,23.135552,,2026-11-27T14:00:00+00:00
+S00403,sample,https://example.com/listing/S00403,495000.0,56.0,8835.47,3,7,2027,primary,Bojary,53.139127,23.171996,,2026-11-20T23:00:00+00:00
+S00398,sample,https://example.com/listing/S00398,423000.0,48.4,8741.39,2,3,1998,secondary,,53.104277,23.139617,,2026-11-18T06:00:00+00:00
+S00128,sample,https://example.com/listing/S00128,708000.0,75.6,9369.26,4,0,1955,secondary,Mickiewicza,,,,2026-11-27T14:00:00+00:00
+S00286,sample,https://example.com/listing/S00286,417000.0,46.7,8924.09,2,8,1977,secondary,Wysoki Stoczek,53.146968,23.115271,,2026-11-17T09:00:00+00:00
+S00412,sample,https://example.com/listing/S00412,876000.0,69.3,12644.64,3,4,2024,primary,Centrum,53.13206,23.15426,,2026-11-26T17:00:00+00:00
+S00108,sample,https://example.com/listing/S00108,601000.0,74.0,8122.59,3,5,1988,secondary,Antoniuk,53.146387,23.14437,,2026-11-19T22:00:00+00:00
+S00371,sample,https://example.com/listing/S00371,470000.0,73.4,6401.27,3,0,1985,secondary,Piasta I,53.13295,23.186767,,2026-11-26T19:00:00+00:00
+S00326,sample,https://example.com/listing/S00326,610000.0,65.4,9324.38,3,4,2027,primary,Antoniuk,,,,2026-11-24T13:00:00+00:00
+S00134,sample,https://example.com/listing/S00134,689000.0,84.3,8173.16,4,5,1958,secondary,Zielone Wzgórza,53.122489,23.110573,,2026-11-30T06:00:00+00:00
+S00453,sample,https://example.com/listing/S00453,373000.0,39.9,9351.41,2,1,2006,secondary,Skorupy,53.123863,23.213747,,2026-11-27T12:00:00+00:00
+S00045,sample,https://example.com/listing/S00045,196000.0,19.5,10047.03,1,10,2011,secondary,Mickiewicza,53.113667,23.150158,,2026-11-26T07:00:00+00:00
+S00461,sample,https://example.com/listing/S00461,299000.0,41.1,7278.63,2,0,2013,secondary,Antoniuk,,,,2026-11-30T02:00:00+00:00
+S00066,sample,https://example.com/listing/S00066,511000.0,50.4,10130.64,2,5,2025,primary,,53.141456,23.181522,,2026-11-18T17:00:00+00:00
+S00284,sample,https://example.com/listing/S00284,184000.0,19.8,9284.59,1,0,2027,primary,Dziesięciny II,53.156228,23.119418,,2026-11-28T21:00:00+00:00
+S00086,sample,https://example.com/listing/S00086,454000.0,63.7,7122.35,3,1,1958,secondary,Białostoczek,53.149166,23.154062,,2026-11-21T10:00:00+00:00
+S00243,sample,https://example.com/listing/S00243,176000.0,19.2,9168.02,1,1,1982,secondary,Bojary,53.136912,23.17965,,2026-11-29T16:00:00+00:00
+S00187,sample,https://example.com/listing/S00187,292000.0,33.7,8670.53,1,1,1960,secondary,Antoniuk,53.14215,23.138557,,2026-11-22T17:00:00+00:00
+S00384,sample,https://example.com/listing/S00384,538000.0,45.2,11898.35,2,11,2016,secondary,Sienkiewicza,53.139559,23.162098,,2026-11-20T20:00:00+00:00
+S00160,sample,https://example.com/listing/S00160,594000.0,67.7,8773.47,3,7,2007,secondary,Nowe Miasto,53.117669,23.11067,,2026-11-30T23:00:00+00:00
+S00013,sample,https://example.com/listing/S00013,487000.0,52.1,9339.5,2,2,1953,secondary,,53.120435,23.161073,,2026-11-17T21:00:00+00:00
+S00036,sample,https://example.com/listing/S00036,468000.0,59.6,7854.8,3,0,2013,secondary,Bacieczki,53.154607,23.090639,,2026-11-19T03:00:00+00:00
+S00029,sample,https://example.com/listing/S00029,314000.0,35.8,8762.53,2,8,2026,primary,Wysoki Stoczek,53.145439,23.115234,,2026-11-20T08:00:00+00:00
+S00171,sample,https://example.com/listing/S00171,556000.0,66.9,8312.27,3,11,1994,secondary,,53.161191,23.118532,,2026-11-29T10:00:00+00:00
+S00143,sample,https://example.com/listing/S00143,362000.0,49.5,7306.81,3,4,1954,secondary,Mickiewicza,,,,2026-11-24T03:00:00+00:00
+S00399,sample,https://example.com/listing/S00399,474000.0,48.0,9877.41,2,2,2025,primary,Dziesięciny II,53.149368,23.119158,,2026-11-24T07:00:00+00:00
+S00343,sample,https://example.com/listing/S00343,774000.0,84.3,9186.06,3,10,1966,secondary,Piaski,53.117839,23.146883,,2026-11-23T16:00:00+00:00
+S00222,sample,https://example.com/listing/S00222,453000.0,51.8,8737.13,2,5,2002,secondary,,53.114354,23.103821,,2026-11-21T18:00:00+00:00
+S00096,sample,https://example.com/listing/S00096,394000.0,40.9,9638.76,2,10,2026,primary,,53.126152,23.110302,,2026-11-20T11:00:00+00:00
+S00052,sample,https://example.com/listing/S00052,480000.0,55.6,8638.69,3,5,2027,primary,,53.140433,23.125483,,2026-11-18T21:00:00+00:00
+S00241,sample,https://example.com/listing/S00241,471000.0,62.2,7568.02,2,3,2026,primary,Dojlidy Górne,53.102643,23.22104,,2026-11-30T10:00:00+00:00
+S00485,sample,https://example.com/listing/S00485,695000.0,60.9,11403.24,3,2,2017,secondary,Sienkiewicza,53.143349,23.171204,,2026-11-21T22:00:00+00:00
+S00379,sample,https://example.com/listing/S00379,489000.0,63.8,7663.84,3,4,1960,secondary,Dojlidy,53.106588,23.205549,,2026-11-19T00:00:00+00:00
+S00179,sample,https://example.com/listing/S00179,741000.0,76.7,9656.32,4,3,2025,primary,Bagnówka,53.147614,23.229372,,2026-11-30T11:00:00+00:00
+S00042,sample,https://example.com/listing/S00042,304000.0,45.1,6746.67,3,1,1978,secondary,Antoniuk,53.141168,23.139141,,2026-11-21T03:00:00+00:00
+S00194,sample,https://example.com/listing/S00194,637000.0,72.2,8819.34,3,0,1999,secondary,Antoniuk,,,,2026-11-23T14:00:00+00:00
+S00422,sample,https://example.com/listing/S00422,590000.0,64.0,9212.4,2,7,1957,secondary,Bojary,53.135746,23.182558,,2026-11-25T06:00:00+00:00
+S00207,sample,https://example.com/listing/S00207,492000.0,59.8,8228.86,2,2,1972,secondary,Dziesięciny II,53.155407,23.117309,,2026-11-25T11:00:00+00:00
+S00283,sample,https://example.com/listing/S00283,494000.0,42.3,11681.62,2,3,1996,secondary,Przydworcowe,,,,2026-11-22T10:00:00+00:00
+S00255,sample,https://example.com/listing/S00255,549000.0,54.2,10137.41,2,2,2024,primary,Dojlidy,53.106031,23.187848,,2026-11-30T03:00:00+00:00
+S00413,sample,https://example.com/listing/S00413,495000.0,70.1,7062.98,3,0,1962,secondary,Dojlidy Górne,53.095691,23.210175,,2026-11-26T08:00:00+00:00
+S00005,sample,https://example.com/listing/S00005,511000.0,56.7,9010.08,2,2,2027,primary,,53.156472,23.121212,,2026-11-24T14:00:00+00:00
+S00257,sample,https://example.com/listing/S00257,379000.0,46.1,8214.48,3,4,1999,secondary,,53.131738,23.104748,,2026-11-26T22:00:00+00:00
+S00449,sample,https://example.com/listing/S00449,330000.0,47.4,6956.06,2,1,1984,secondary,Dojlidy,53.094645,23.158237,,2026-11-29T17:00:00+00:00
+S00101,sample,https://example.com/listing/S00101,488000.0,56.0,8720.86,2,0,2015,secondary,Przydworcowe,,,,2026-11-22T16:00:00+00:00
+S00227,sample,https://example.com/listing/S00227,614000.0,63.8,9627.59,3,0,2006,secondary,,53.13298,23.172833,,2026-11-17T15:00:00+00:00
+S00430,sample,https://example.com/listing/S00430,309000.0,40.3,7664.73,2,3,1992,secondary,,53.097685,23.189501,,2026-11-20T01:00:00+00:00
+S00214,sample,https://example.com/listing/S00214,440000.0,45.6,9648.64,2,10,2024,primary,,53.139711,23.183492,,2026-11-23T22:00:00+00:00
+S00172,sample,https://example.com/listing/S00172,468000.0,54.7,8560.64,3,2,1957,secondary,Nowe Miasto,53.112788,23.1177,,2026-11-28T20:00:00+00:00
+S00099,sample,https://example.com/listing/S00099,533000.0,64.0,8330.48,4,8,1976,secondary,Bema,,,,2026-11-17T23:00:00+00:00
+S00293,sample,https://example.com/listing/S00293,419000.0,57.1,7332.38,3,3,1964,secondary,Nowe Miasto,,,,2026-11-24T09:00:00+00:00
+S00216,sample,https://example.com/listing/S00216,739000.0,97.8,7553.45,5,2,1958,secondary,Słoneczny Stok,53.131591,23.110903,,2026-11-29T03:00:00+00:00
+S00062,sample,https://example.com/listing/S00062,572000.0,54.4,10523.66,2,0,2027,primary,,53.112397,23.124855,,2026-11-19T11:00:00+00:00
+S00048,sample,https://example.com/listing/S00048,369000.0,39.0,9460.8,2,3,2014,secondary,,53.149505,23.143918,,2026-11-22T07:00:00+00:00
+S00033,sample,https://example.com/listing/S00033,484000.0,57.5,8416.28,3,5,2024,primary,Bema,53.118915,23.132948,,2026-11-18T04:00:00+00:00
+S00268,sample,https://example.com/listing/S00268,489000.0,53.8,9082.83,2,4,2002,secondary,Kawaleryjskie,,,,2026-11-28T14:00:00+00:00
+S00328,sample,https://example.com/listing/S00328,576000.0,52.9,10881.53,3,5,2024,primary,Bojary,53.138122,23.181995,,2026-11-26T13:00:00+00:00
+S00201,sample,https://example.com/listing/S00201,777000.0,75.6,10284.52,4,2,2027,primary,,53.143175,23.165297,,2026-11-25T06:00:00+00:00
+S00447,sample,https://example.com/listing/S00447,492000.0,52.3,9409.07,1,0,1951,secondary,,53.123094,23.219977,,2026-11-23T05:00:00+00:00
+S00028,sample,https://example.com/listing/S00028,621000.0,57.9,10726.16,2,5,2026,primary,,53.12326,23.16203,,2026-11-19T21:00:00+00:00
+S00425,sample,https://example.com/listing/S00425,489000.0,58.1,8421.76,2,7,1963,secondary,,53.129839,23.187965,,2026-11-22T16:00:00+00:00
+S00231,sample,https://example.com/listing/S00231,568000.0,73.8,7698.29,3,3,1984,secondary,Skorupy,53.125856,23.22146,,2026-11-20T14:00:00+00:00
+S00261,sample,https://example.com/listing/S00261,491000.0,49.5,9916.11,2,1,1956,secondary,Mickiewicza,,,,2026-11-24T06:00:00+00:00
+S00289,sample,https://example.com/listing/S00289,745000.0,63.3,11769.8,4,1,1976,secondary,,53.122037,23.149392,,2026-11-17T14:00:00+00:00
+S00163,sample,https://example.com/listing/S00163,497000.0,54.6,9102.5,2,4,1976,secondary,Centrum,53.137256,23.145957,,2026-11-26T21:00:00+00:00
+S00426,sample,https://example.com/listing/S00426,581000.0,78.6,7396.43,3,0,1977,secondary,słoneczny stok,,,,2026-11-26T22:00:00+00:00
+S00139,sample,https://example.com/listing/S00139,417000.0,45.7,9125.47,3,8,1978,secondary,Piaski,53.115444,23.150151,,2026-11-19T06:00:00+00:00
+S00063,sample,https://example.com/listing/S00063,606000.0,63.1,9597.01,3,0,2025,primary,Wygoda,53.1466,23.203455,,2026-11-20T22:00:00+00:00
+S00136,sample,https://example.com/listing/S00136,669000.0,57.4,11652.86,3,2,2027,primary,Bojary,,,,2026-11-21T02:00:00+00:00
+S00129,sample,https://example.com/listing/S00129,748000.0,76.6,9766.0,3,3,1955,secondary,,53.133374,23.143828,,2026-11-27T07:00:00+00:00
+S00477,sample,https://example.com/listing/S00477,580000.0,56.9,10189.92,2,9,2009,secondary,,53.129493,23.160921,,2026-11-28T04:00:00+00:00
+S00009,sample,https://example.com/listing/S00009,361000.0,43.8,8248.22,2,1,2002,secondary,Kawaleryjskie,,,,2026-11-18T07:00:00+00:00
+S00327,sample,https://example.com/listing/S00327,967000.0,80.0,12081.41,3,2,2005,secondary,Piaski,,,,2026-11-26T16:00:00+00:00
+S00464,sample,https://example.com/listing/S00464,516000.0,63.3,8156.42,2,1,1992,secondary,Dziesięciny 2,,,,2026-11-30T06:00:00+00:00
+S00065,sample,https://example.com/listing/S00065,392000.0,51.8,7568.62,2,5,1980,secondary,Nowe Miasto,53.105036,23.128541,,2026-11-29T17:00:00+00:00
+S00301,sample,https://example.com/listing/S00301,479000.0,62.3,7687.25,2,3,1979,secondary,Wysoki Stoczek,53.146036,23.115705,,2026-11-24T01:00:00+00:00
+S00015,sample,https://example.com/listing/S00015,425000.0,41.5,10252.79,2,2,2025,primary,,,,,2026-11-28T22:00:00+00:00
+S00157,sample,https://example.com/listing/S00157,657000.0,69.0,9517.17,4,3,2026,primary,Bema,53.115341,23.128767,,2026-11-21T09:00:00+00:00
+S00041,sample,https://example.com/listing/S00041,566000.0,68.2,8303.55,3,0,1965,secondary,Młodych,53.126592,23.117599,,2026-11-20T15:00:00+00:00
+S00380,sample,https://example.com/listing/S00380,563000.0,80.6,6981.93,3,2,1972,secondary,,53.148069,23.079994,,2026-11-28T19:00:00+00:00
+S00469,sample,https://example.com/listing/S00469,399000.0,48.9,8161.16,2,7,1981,secondary,Zielone Wzgórza,53.121139,23.101003,,2026-11-23T15:00:00+00:00
+S00404,sample,https://example.com/listing/S00404,785000.0,68.9,11386.85,3,5,2027,primary,Bojary,53.132734,23.175971,,2026-11-26T09:00:00+00:00
+S00217,sample,https://example.com/listing/S00217,306000.0,34.4,8893.9,1,5,1997,secondary,Bema,53.120537,23.142382,,2026-11-26T02:00:00+00:00
+S00280,sample,https://example.com/listing/S00280,460000.0,37.6,12217.93,1,3,2025,primary,,53.128966,23.151519,,2026-11-26T21:00:00+00:00
+S00435,sample,https://example.com/listing/S00435,915000.0,100.7,9082.16,4,5,2024,primary,Młodych,53.135928,23.108394,,2026-11-29T18:00:00+00:00
+S00431,sample,https://example.com/listing/S00431,630000.0,78.7,8009.88,3,6,1992,secondary,Os. Dziesięciny I,,,,2026-11-28T09:00:00+00:00
+S00338,sample,https://example.com/listing/S00338,422000.0,51.4,8216.11,2,6,1985,secondary,Białostoczek,53.136484,23.140688,,2026-11-27T00:00:00+00:00
+S00237,sample,https://example.com/listing/S00237,887000.0,72.8,12178.48,3,6,2026,primary,Bojary,53.137057,23.170976,,2026-11-27T07:00:00+00:00
+S00208,sample,https://example.com/listing/S00208,515000.0,62.9,8186.4,3,2,2017,secondary,,53.132267,23.094257,,2026-11-27T16:00:00+00:00
+S00213,sample,https://example.com/listing/S00213,383000.0,51.7,7414.6,2,4,1993,secondary,,53.133675,23.100145,,2026-11-28T13:00:00+00:00
+S00296,sample,https://example.com/listing/S00296,793000.0,74.1,10697.34,3,1,1967,secondary,Centrum,53.134217,23.149114,,2026-11-22T08:00:00+00:00
+S00458,sample,https://example.com/listing/S00458,810000.0,75.0,10804.86,4,2,2024,primary,Zielone Wzgórza,53.120752,23.101474,,2026-11-26T14:00:00+00:00
+S00252,sample,https://example.com/listing/S00252,334000.0,39.8,8395.83,2,2,1963,secondary,,53.155288,23.13779,,2026-11-19T13:00:00+00:00
+S00489,sample,https://example.com/listing/S00489,111000.0,50.8,2184.25,2,1,1983,secondary,Starosielce,53.126168,23.077166,,2026-11-21T16:00:00+00:00
+S00487,sample,https://example.com/listing/S00487,168000.0,55.2,3042.43,3,3,2026,primary,Piasta I,53.132765,23.183518,,2026-11-29T12:00:00+00:00
+S00304,sample,https://example.com/listing/S00304,499000.0,53.6,9304.74,2,3,2024,primary,Bema,53.118794,23.125644,,2026-11-17T16:00:00+00:00
+S00351,sample,https://example.com/listing/S00351,515000.0,56.8,9066.82,3,2,2012,secondary,Piasta I,,,,2026-11-28T11:00:00+00:00
+S00270,sample,https://example.com/listing/S00270,436000.0,49.7,8775.15,4,3,2026,primary,Antoniuk,53.14638,23.137178,,2026-11-25T00:00:00+00:00
+S00202,sample,https://example.com/listing/S00202,548000.0,47.5,11526.06,2,4,2024,primary,,53.132145,23.195945,,2026-11-19T13:00:00+00:00
+S00162,sample,https://example.com/listing/S00162,367000.0,43.2,8491.6,2,0,1961,secondary,Słoneczny Stok,53.133893,23.101617,,2026-11-23T22:00:00+00:00
+S00044,sample,https://example.com/listing/S00044,518000.0,62.6,8281.31,2,10,1951,secondary,Kawaleryjskie,53.105107,23.134904,,2026-11-22T19:00:00+00:00
+S00218,sample,https://example.com/listing/S00218,668000.0,92.5,7221.71,3,10,1974,secondary,Piasta I,53.136071,23.188031,,2026-11-28T17:00:00+00:00
+S00402,sample,https://example.com/listing/S00402,608000.0,62.0,9805.62,3,4,2026,primary,Leśna Dolina,53.138195,23.103734,,2026-11-25T01:00:00+00:00
+S00191,sample,https://example.com/listing/S00191,451000.0,57.6,7823.45,3,1,1957,secondary,Nowe Miasto,53.107905,23.130175,,2026-11-26T07:00:00+00:00
+S00310,sample,https://example.com/listing/S00310,498000.0,61.1,8153.35,2,1,2015,secondary,Słoneczny Stok,53.12781,23.102852,,2026-11-25T21:00:00+00:00
+S00260,sample,https://example.com/listing/S00260,356000.0,43.9,8102.2,2,4,1963,secondary,os. Nowe Miasto,,,,2026-11-30T20:00:00+00:00
+S00106,sample,https://example.com/listing/S00106,473000.0,65.7,7194.44,3,1,2022,secondary,,53.146403,23.128563,,2026-11-28T06:00:00+00:00
+S00054,sample,https://example.com/listing/S00054,729000.0,64.7,11271.07,2,0,2027,primary,Mickiewicza,53.117695,23.184102,,2026-11-26T04:00:00+00:00
+S00390,sample,https://example.com/listing/S00390,244000.0,29.1,8386.28,1,4,2016,secondary,Jaroszówka,53.172125,23.186676,,2026-11-25T22:00:00+00:00
+S00002,sample,https://example.com/listing/S00002,687000.0,68.6,10013.1,3,0,2024,primary,Piaski,53.126179,23.158309,,2026-11-17T10:00:00+00:00
+S00442,sample,https://example.com/listing/S00442,484000.0,59.4,8154.63,3,8,2027,primary,Bacieczki,53.147896,23.078322,,2026-11-23T23:00:00+00:00
+S00483,sample,https://example.com/listing/S00483,475000.0,45.1,10528.77,2,4,1999,secondary,Centrum,,,,2026-11-20T11:00:00+00:00
+S00050,sample,https://example.com/listing/S00050,524000.0,57.9,9048.05,3,9,2025,primary,Przydworcowe,53.122202,23.143753,,2026-11-23T11:00:00+00:00
+S00420,sample,https://example.com/listing/S00420,606000.0,78.1,7761.82,4,3,1959,secondary,Dojlidy,53.087354,23.183954,,2026-11-26T06:00:00+00:00
+S00081,sample,https://example.com/listing/S00081,478000.0,62.4,7657.43,2,1,2019,secondary,Antoniuk,53.137662,23.121049,,2026-11-21T14:00:00+00:00
+S00206,sample,https://example.com/listing/S00206,854000.0,100.5,8496.06,5,3,1965,secondary,Słoneczny Stok,53.12593,23.109182,,2026-11-19T06:00:00+00:00
+S00035,sample,https://example.com/listing/S00035,389000.0,34.8,11167.35,1,1,2024,primary,Piaski,53.12695,23.157743,,2026-11-19T03:00:00+00:00
+S00264,sample,https://example.com/listing/S00264,467000.0,57.4,8129.61,4,5,1952,secondary,Słoneczny Stok,53.129021,23.109109,,2026-11-24T20:00:00+00:00
+S00428,sample,https://example.com/listing/S00428,705000.0,84.6,8330.24,4,10,1952,secondary,Wygoda,53.147612,23.186581,,2026-11-27T20:00:00+00:00
+S00367,sample,https://example.com/listing/S00367,423000.0,43.5,9715.48,2,7,1962,secondary,Sienkiewicza,53.136529,23.161102,,2026-11-21T12:00:00+00:00
+S00092,sample,https://example.com/listing/S00092,437000.0,49.1,8899.09,2,3,2023,secondary,,53.12743,23.156533,,2026-11-30T16:00:00+00:00
+S00340,sample,https://example.com/listing/S00340,457000.0,39.5,11584.24,2,4,2027,primary,Śródmieście,,,,2026-11-24T15:00:00+00:00
+S00474,sample,https://example.com/listing/S00474,318000.0,37.3,8532.33,2,2,2026,primary,Starosielce,53.113171,23.097428,,2026-11-17T21:00:00+00:00
+S00053,sample,https://example.com/listing/S00053,276000.0,33.1,8349.48,2,2,2008,secondary,Bacieczki,53.152056,23.09863,,2026-11-24T02:00:00+00:00
+S00346,sample,https://example.com/listing/S00346,520000.0,46.4,11218.61,2,4,2025,primary,Kawaleryjskie,53.112744,23.14192,,2026-11-19T06:00:00+00:00
+S00265,sample,https://example.com/listing/S00265,343000.0,38.7,8859.21,2,4,2024,primary,Nowe Miasto,53.114296,23.122457,,2026-11-17T21:00:00+00:00
+S00242,sample,https://example.com/listing/S00242,894000.0,92.7,9648.0,3,0,2024,primary,,53.131032,23.13888,,2026-11-19T00:00:00+00:00
+S00014,sample,https://example.com/listing/S00014,559000.0,61.4,9102.64,4,4,2027,primary,,53.117436,23.14145,,2026-11-22T03:00:00+00:00
+S00316,sample,https://example.com/listing/S00316,643000.0,65.3,9840.14,3,9,2027,primary,,53.14325,23.166724,,2026-11-22T16:00:00+00:00
+S00089,sample,https://example.com/listing/S00089,501000.0,51.5,9724.31,2,0,2026,primary,Bema,53.123413,23.137657,,2026-11-28T23:00:00+00:00
+S00388,sample,https://example.com/listing/S00388,281000.0,41.3,6801.03,2,1,2010,secondary,Starosielce,53.120815,23.09071,,2026-11-23T23:00:00+00:00
+S00274,sample,https://example.com/listing/S00274,733000.0,68.6,10679.07,2,0,2024,primary,Leśna Dolina,53.136644,23.086541,,2026-11-19T20:00:00+00:00
+S00167,sample,https://example.com/listing/S00167,581000.0,55.4,10478.31,3,9,1992,secondary,Mickiewicza,53.123832,23.184831,,2026-11-30T02:00:00+00:00
+S00329,sample,https://example.com/listing/S00329,407000.0,63.9,6370.93,3,5,1966,secondary,Starosielce,53.142455,23.070976,,2026-11-18T09:00:00+00:00
+S00456,sample,https://example.com/listing/S00456,682000.0,65.1,10471.32,3,1,1984,secondary,,53.14323,23.171569,,2026-11-23T19:00:00+00:00
+S00135,sample,https://example.com/listing/S00135,587000.0,81.5,7204.99,4,3,2022,secondary,Dziesięciny I,,,,2026-11-18T15:00:00+00:00
+S00307,sample,https://example.com/listing/S00307,495000.0,54.4,9095.39,2,3,2024,primary,Zielone Wzgórza,53.120212,23.103299,,2026-11-21T00:00:00+00:00
+S00481,sample,https://example.com/listing/S00481,479000.0,57.5,8325.9,3,4,2004,secondary,Piasta I,53.132114,23.191393,,2026-11-23T18:00:00+00:00
+S00320,sample,https://example.com/listing/S00320,322000.0,36.4,8842.11,3,5,2027,primary,Dziesięciny II,53.154719,23.123666,,2026-11-23T05:00:00+00:00
+S00244,sample,https://example.com/listing/S00244,256000.0,23.9,10697.94,1,4,1976,secondary,Bojary,53.141695,23.174877,,2026-11-24T03:00:00+00:00
+S00055,sample,https://example.com/listing/S00055,635000.0,52.8,12021.81,2,7,2023,secondary,,53.134178,23.147608,,2026-11-22T20:00:00+00:00
+S00364,sample,https://example.com/listing/S00364,662000.0,66.4,9970.63,2,0,1955,secondary,Piaski,53.128146,23.157989,,2026-11-18T03:00:00+00:00
+S00051,sample,https://example.com/listing/S00051,493000.0,68.4,7210.01,3,5,1982,secondary,Wysoki Stoczek,53.142312,23.097204,,2026-11-27T18:00:00+00:00
+S00457,sample,https://example.com/listing/S00457,870000.0,89.0,9780.2,4,11,1985,secondary,Białostoczek,53.146947,23.15227,,2026-11-27T04:00:00+00:00
+S00175,sample,https://example.com/listing/S00175,433000.0,53.5,8095.0,2,1,2027,primary,Dojlidy,53.090476,23.171951,,2026-11-22T06:00:00+00:00
+S00446,sample,https://example.com/listing/S00446,291000.0,42.5,6851.19,3,7,1974,secondary,,53.145375,23.132457,,2026-11-23T15:00:00+00:00
+S00190,sample,https://example.com/listing/S00190,557000.0,76.5,7283.22,3,2,1965,secondary,Nowe Miasto,53.107048,23.112172,,2026-11-25T09:00:00+00:00
+S00031,sample,https://example.com/listing/S00031,616000.0,46.5,13240.28,2,4,2027,primary,Centrum,53.136967,23.151297,,2026-11-17T22:00:00+00:00
+S00188,sample,https://example.com/listing/S00188,405000.0,41.1,9858.26,2,6,2025,primary,Zielone Wzgórza,53.119783,23.106186,,2026-11-17T23:00:00+00:00
+S00170,sample,https://example.com/listing/S00170,422000.0,48.4,8711.42,2,11,1968,secondary,,53.107251,23.142091,,2026-11-27T10:00:00+00:00
+S00059,sample,https://example.com/listing/S00059,580000.0,76.7,7566.52,4,3,2025,primary,Skorupy,53.114196,23.226239,,2026-11-18T22:00:00+00:00
+S00049,sample,https://example.com/listing/S00049,490000.0,49.0,10004.42,1,10,2012,secondary,,,,,2026-11-28T21:00:00+00:00
+S00345,sample,https://example.com/listing/S00345,432000.0,47.2,9157.05,2,1,2027,primary,DZIESIĘCINY II,,,,2026-11-27T20:00:00+00:00
+S00236,sample,https://example.com/listing/S00236,672000.0,63.9,10523.01,2,10,2024,primary,Nowe Miasto,53.099304,23.133055,,2026-11-25T07:00:00+00:00
+S00253,sample,https://example.com/listing/S00253,851000.0,76.3,11160.08,3,0,2026,primary,Mickiewicza,53.109602,23.151925,,2026-11-22T05:00:00+00:00
+S00022,sample,https://example.com/listing/S00022,402000.0,39.2,10246.9,2,9,1988,secondary,Nowe Miasto,53.116647,23.125939,,2026-11-30T02:00:00+00:00
+S00314,sample,https://example.com/listing/S00314,689000.0,60.5,11397.15,4,2,2024,primary,Sienkiewicza,53.142847,23.170506,,2026-11-21T19:00:00+00:00
+S00460,sample,https://example.com/listing/S00460,521000.0,45.6,11431.7,2,2,2026,primary,,53.14981,23.113783,,2026-11-29T23:00:00+00:00
+S00161,sample,https://example.com/listing/S00161,378000.0,47.9,7891.76,2,0,1969,secondary,Zielone Wzgórza,53.125499,23.104743,,2026-11-29T05:00:00+00:00
+S00277,sample,https://example.com/listing/S00277,875000.0,78.6,11137.32,4,0,2024,primary,Centrum,53.130299,23.161351,,2026-11-18T13:00:00+00:00
+S00444,sample,https://example.com/listing/S00444,615000.0,74.1,8299.63,4,2,1971,secondary,,53.119151,23.135594,,2026-11-21T04:00:00+00:00
+S00192,sample,https://example.com/listing/S00192,448000.0,51.9,8624.79,4,1,1960,secondary,Kawaleryjskie,53.104096,23.140782,,2026-11-26T07:00:00+00:00
+S00386,sample,https://example.com/listing/S00386,359000.0,38.4,9354.02,2,1,2024,primary,Kawaleryjskie,53.110814,23.141206,,2026-11-18T12:00:00+00:00
+S00294,sample,https://example.com/listing/S00294,364000.0,31.3,11617.36,2,9,2024,primary,Nowe Miasto,53.09574,23.128489,,2026-11-22T01:00:00+00:00
+S00414,sample,https://example.com/listing/S00414,535000.0,72.3,7402.31,2,0,1951,secondary,Wysoki Stoczek,,,,2026-11-29T04:00:00+00:00
+S00344,sample,https://example.com/listing/S00344,961000.0,118.6,8106.12,5,5,2024,primary,Słoneczny Stok,53.130847,23.110271,,2026-11-25T11:00:00+00:00
+S00258,sample,https://example.com/listing/S00258,394000.0,43.1,9142.51,2,1,2024,primary,,53.133234,23.133282,,2026-11-25T13:00:00+00:00
+S00309,sample,https://example.com/listing/S00309,592000.0,65.5,9037.64,3,7,1975,secondary,Wysoki Stoczek,53.140819,23.114328,,2026-11-26T15:00:00+00:00
+S00150,sample,https://example.com/listing/S00150,511000.0,50.2,10173.95,3,2,1976,secondary,Przydworcowe,53.129795,23.13255,,2026-11-22T04:00:00+00:00
+S00131,sample,https://example.com/listing/S00131,611000.0,76.0,8037.97,3,4,1989,secondary,Białostoczek,53.148029,23.148015,,2026-11-22T21:00:00+00:00
+S00152,sample,https://example.com/listing/S00152,531000.0,54.0,9827.99,2,11,2027,primary,,53.1402,23.114472,,2026-11-30T04:00:00+00:00
+S00360,sample,https://example.com/listing/S00360,224000.0,23.6,9484.84,2,7,2017,secondary,,53.128178,23.133793,,2026-11-24T08:00:00+00:00
+S00100,sample,https://example.com/listing/S00100,413000.0,57.7,7161.06,2,3,1965,secondary,Dziesięciny II,53.152646,23.114908,,2026-11-28T17:00:00+00:00
+S00373,sample,https://example.com/listing/S00373,679000.0,75.4,9009.13,4,2,2012,secondary,Mickiewicza,53.119878,23.168964,,2026-11-27T14:00:00+00:00
+S00088,sample,https://example.com/listing/S00088,408000.0,46.7,8730.96,3,2,1987,secondary,Dziesięciny I,53.157942,23.133125,,2026-11-18T17:00:00+00:00
+S00459,sample,https://example.com/listing/S00459,512000.0,55.2,9281.03,2,0,1960,secondary,,53.123873,23.175224,,2026-11-20T16:00:00+00:00
+S00331,sample,https://example.com/listing/S00331,708000.0,88.4,8005.34,3,6,1977,secondary,Leśna Dolina,53.138669,23.105808,,2026-11-18T17:00:00+00:00
+S00215,sample,https://example.com/listing/S00215,502000.0,67.7,7413.01,3,0,1977,secondary,Piasta 1,,,,2026-11-21T14:00:00+00:00
+S00467,sample,https://example.com/listing/S00467,249000.0,36.2,6878.74,4,2,1961,secondary,Dojlidy Górne,53.084649,23.20599,,2026-11-30T23:00:00+00:00
+S00122,sample,https://example.com/listing/S00122,640000.0,72.1,8881.79,4,5,1974,secondary,Wygoda,53.144785,23.194735,,2026-11-22T01:00:00+00:00
+S00371,sample,https://example.com/listing/S00371,470000.0,73.4,6401.27,3,0,1985,secondary,Piasta I,53.13295,23.186767,,2026-11-26T19:00:00+00:00
+S00021,sample,https://example.com/listing/S00021,366000.0,45.4,8054.81,3,4,1990,secondary,Wysoki Stoczek,53.146315,23.103531,,2026-11-18T21:00:00+00:00
+S00189,sample,https://example.com/listing/S00189,791000.0,87.4,9054.1,5,0,1986,secondary,Piasta I,53.131848,23.19407,,2026-11-17T15:00:00+00:00
+S00072,sample,https://example.com/listing/S00072,693000.0,82.1,8445.11,3,7,1966,secondary,Sienkiewicza,53.138838,23.165422,,2026-11-21T02:00:00+00:00
+S00107,sample,https://example.com/listing/S00107,693000.0,100.5,6895.74,5,4,2023,secondary,,53.127924,23.067226,,2026-11-24T08:00:00+00:00
+S00271,sample,https://example.com/listing/S00271,674000.0,66.8,10094.15,2,10,1994,secondary,Piasta I,53.136426,23.193066,,2026-11-22T12:00:00+00:00
+S00349,sample,https://example.com/listing/S00349,318000.0,37.7,8430.81,1,6,1980,secondary,Przydworcowe,53.131303,23.139547,,2026-11-22T04:00:00+00:00
+S00436,sample,https://example.com/listing/S00436,881000.0,86.7,10161.86,4,4,2008,secondary,,53.136472,23.211193,,2026-11-26T16:00:00+00:00
+S00103,sample,https://example.com/listing/S00103,467000.0,56.0,8345.49,2,3,2026,primary,słoneczny stok,,,,2026-11-30T05:00:00+00:00
