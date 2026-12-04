@@ -12,7 +12,7 @@ import pandas as pd
 from apartment_price_map import storage
 from apartment_price_map.config import Settings
 from apartment_price_map.geo.assign import Geocoder, assign_districts
-from apartment_price_map.geo.districts import get_districts
+from apartment_price_map.geo.districts import get_districts, load_districts
 from apartment_price_map.processing.cleaning import deduplicate, remove_outliers, validate_listings
 from apartment_price_map.processing.stats import compute_district_stats
 
@@ -45,7 +45,13 @@ def load_input(settings: Settings, dataset: Dataset = "auto") -> tuple[pd.DataFr
 
 
 def load_district_polygons(settings: Settings) -> gpd.GeoDataFrame:
-    """District polygons for the configured city (cache -> download -> bundled sample)."""
+    """District polygons for the configured city.
+
+    Order: local cache -> bundled boundaries for this city (instant, offline) -> download.
+    Use ``apm districts --refresh`` to fetch fresh boundaries from OpenStreetMap.
+    """
+    if not settings.districts_path.exists() and settings.sample_districts_path.exists():
+        return load_districts(settings.sample_districts_path)
     return get_districts(
         settings.city,
         settings.districts_path,

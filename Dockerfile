@@ -19,10 +19,7 @@ COPY README.md ./
 COPY src ./src
 COPY app ./app
 COPY data/sample ./data/sample
-RUN uv sync --locked --no-dev \
-    # Seed the district cache from the bundled boundaries: no Overpass call at startup.
-    && mkdir -p data/geo \
-    && cp data/sample/bialystok_districts.geojson data/geo/
+RUN uv sync --locked --no-dev
 
 EXPOSE 8501
 HEALTHCHECK --interval=30s --timeout=5s --start-period=20s \
