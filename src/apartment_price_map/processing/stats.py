@@ -27,6 +27,10 @@ def compute_district_stats(
     price metrics are still reported but should not be presented as reliable.
     """
     now = now or datetime.now(UTC)
+    if listings.empty or "district" not in listings.columns:
+        listings = pd.DataFrame(
+            {"district": [], "price_per_m2": [], "area_m2": []}, dtype=float
+        ).astype({"district": object})
     located = listings.dropna(subset=["district"])
     grouped = located.groupby("district")
     stats = pd.DataFrame(

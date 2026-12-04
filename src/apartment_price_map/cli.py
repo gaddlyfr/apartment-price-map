@@ -106,9 +106,33 @@ def process(
 
 
 @app.command(name="map")
-def map_() -> None:
+def map_(
+    markers: bool = typer.Option(True, help="Include a (toggleable) layer with listing points."),
+    open_browser: bool = typer.Option(False, "--open", help="Open the map in a browser."),
+) -> None:
     """Render the choropleth map to output/map.html."""
-    log.info("Not implemented yet.")
+    from apartment_price_map.pipeline import load_district_polygons, load_processed, run_processing
+    from apartment_price_map.viz.map import build_map, save_map
+
+    settings = get_settings()
+    result = load_processed(settings)
+    if result is None:
+        log.info("No processed data yet; running processing first.")
+        result = run_processing(settings)
+    fmap = build_map(
+        load_district_polygons(settings),
+        result.stats,
+        result.listings if markers else None,
+        city=settings.city,
+        dataset=result.dataset,
+        min_listings=settings.min_listings_per_district,
+    )
+    path = save_map(fmap, settings.map_path)
+    typer.echo(f"Map saved to {path}")
+    if open_browser:
+        import webbrowser
+
+        webbrowser.open(path.resolve().as_uri())
 
 
 @app.command()
