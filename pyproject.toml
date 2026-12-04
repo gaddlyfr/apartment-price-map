@@ -1,0 +1,87 @@
+[project]
+name = "apartment-price-map"
+version = "0.1.0"
+description = "Scrape apartment listings, compute price per m² by district and render an interactive choropleth map."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [{ name = "Gaddly" }]
+dependencies = [
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "typer>=0.12",
+    "pandas>=2.2",
+    "pyarrow>=16.0",
+    "geopandas>=1.0",
+    "shapely>=2.0",
+    "httpx>=0.27",
+    "tenacity>=8.3",
+    "selectolax>=0.3.21",
+    "playwright>=1.45",
+    "geopy>=2.4",
+    "folium>=0.17",
+    "branca>=0.7",
+    "streamlit>=1.36",
+    "streamlit-folium>=0.21",
+]
+
+[project.scripts]
+apm = "apartment_price_map.cli:app"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "pandas-stubs>=2.2",
+    "types-shapely>=2.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/apartment_price_map"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "app", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "N", "RUF", "PTH", "C4"]
+ignore = ["B008"]  # typer uses function calls in argument defaults
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["N802"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+disallow_untyped_calls = false
+disallow_any_generics = false
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = [
+    "geopandas.*",
+    "folium.*",
+    "branca.*",
+    "streamlit_folium.*",
+    "geopy.*",
+    "selectolax.*",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "network: tests that hit the network or launch a browser (disabled in CI)",
+]

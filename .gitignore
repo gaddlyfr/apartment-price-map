@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Environment
+.env
+
+# Data (scraped data never goes to the repo; only the synthetic sample does)
+data/*
+!data/sample/
+!data/sample/**
+output/
+
+# Local working notes (not part of the public repo)
+CLAUDE.md
+PROJECT_SPEC.md
