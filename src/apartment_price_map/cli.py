@@ -84,9 +84,46 @@ def districts(
 
 
 @app.command()
-def scrape() -> None:
-    """Scrape apartment listings (rate limited, page-capped)."""
-    log.info("Not implemented yet.")
+def scrape(
+    pages: int | None = typer.Option(None, "--pages", min=1, help="Max result pages to fetch."),
+    source: str | None = typer.Option(None, help="Scraper to use (see --help for the list)."),
+    no_cache: bool = typer.Option(False, "--no-cache", help="Ignore cached responses."),
+) -> None:
+    """Scrape apartment listings politely (robots.txt, 2-5 s delays, retries, page cap)."""
+    import asyncio
+
+    from apartment_price_map.scraping import available_scrapers
+    from apartment_price_map.scraping.browser import PageCache, PoliteBrowser
+    from apartment_price_map.storage import upsert_raw_listings
+
+    settings = get_settings()
+    scrapers = available_scrapers()
+    if not scrapers:
+        typer.echo(
+            "No portal scraper is enabled yet. Use the sample data (`apm sample`) "
+            "or add a scraper in apartment_price_map/scraping/ (see base.py)."
+        )
+        raise typer.Exit(code=1)
+    name = source or next(iter(scrapers))
+    if name not in scrapers:
+        raise typer.BadParameter(f"choose one of: {', '.join(scrapers)}", param_hint="--source")
+    scraper = scrapers[name](settings)
+    cache = None if no_cache or not settings.use_cache else PageCache(settings.cache_dir / name)
+
+    async def _run() -> int:
+        async with PoliteBrowser(
+            user_agent=settings.user_agent,
+            min_delay_s=settings.min_delay_s,
+            max_delay_s=settings.max_delay_s,
+            timeout_s=settings.request_timeout_s,
+            cache=cache,
+            headless=settings.headless,
+        ) as browser:
+            listings = await scraper.scrape(browser, pages or settings.max_pages)
+        return upsert_raw_listings(settings.db_path, listings)
+
+    saved = asyncio.run(_run())
+    typer.echo(f"Saved {saved} listings from {name} to {settings.db_path}")
 
 
 @app.command()
